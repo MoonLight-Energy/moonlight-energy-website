@@ -1,0 +1,94 @@
+{
+ "redirects": [
+  {
+   "source": "/blog",
+   "destination": "/#blog",
+   "permanent": true
+  },
+  {
+   "source": "/blog/",
+   "destination": "/#blog",
+   "permanent": true
+  },
+  {
+   "source": "/about-us",
+   "destination": "/#about",
+   "permanent": true
+  },
+  {
+   "source": "/about-us/",
+   "destination": "/#about",
+   "permanent": true
+  },
+  {
+   "source": "/contact-us",
+   "destination": "/#contact",
+   "permanent": true
+  },
+  {
+   "source": "/contact-us/",
+   "destination": "/#contact",
+   "permanent": true
+  },
+  {
+   "source": "/swap-it",
+   "destination": "https://myswapit.com",
+   "permanent": true
+  },
+  {
+   "source": "/swap-it/",
+   "destination": "https://myswapit.com",
+   "permanent": true
+  },
+  {
+   "source": "/starlight",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/starlight/",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/home",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/home/",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/the-environmental-benefits-of-electric-motorbike-battery-swapping-in-urban-areas",
+   "destination": "/#blog/environmental-benefits-of-battery-swapping-in-urban-areas",
+   "permanent": true
+  },
+  {
+   "source": "/the-environmental-benefits-of-electric-motorbike-battery-swapping-in-urban-areas/",
+   "destination": "/#blog/environmental-benefits-of-battery-swapping-in-urban-areas",
+   "permanent": true
+  },
+  {
+   "source": "/sustainable-energy-solutions-for-electric-motorbike-fleets-reducing-costs-and-emissions",
+   "destination": "/#blog/sustainable-energy-solutions-for-electric-motorbike-fleets",
+   "permanent": true
+  },
+  {
+   "source": "/sustainable-energy-solutions-for-electric-motorbike-fleets-reducing-costs-and-emissions/",
+   "destination": "/#blog/sustainable-energy-solutions-for-electric-motorbike-fleets",
+   "permanent": true
+  },
+  {
+   "source": "/battery-swapping-vs-traditional-charging-the-future-of-electric-motorbike-mobility",
+   "destination": "/#blog/battery-swapping-vs-traditional-charging",
+   "permanent": true
+  },
+  {
+   "source": "/battery-swapping-vs-traditional-charging-the-future-of-electric-motorbike-mobility/",
+   "destination": "/#blog/battery-swapping-vs-traditional-charging",
+   "permanent": true
+  }
+ ]
+}
