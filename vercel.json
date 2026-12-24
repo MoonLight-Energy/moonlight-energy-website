@@ -84,9 +84,28 @@
  ],
  "rewrites": [
   {
+   "source": "/about",
+   "destination": "/about.html"
+  },
+  {
+   "source": "/contact",
+   "destination": "/contact.html"
+  },
+  {
+   "source": "/blog",
+   "destination": "/blog.html"
+  },
+  {
+   "source": "/blog/brief",
+   "destination": "/blog.html"
+  },
+  {
+   "source": "/blog/:slug",
+   "destination": "/blog/:slug.html"
+  },
+  {
    "source": "/(.*)",
-   "destination": "/"
+   "destination": "/index.html"
   }
- ],
- "cleanUrls": true
+ ]
 }
