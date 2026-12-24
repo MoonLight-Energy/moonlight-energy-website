@@ -4,8 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="/">
-<title>Moonlight Energy</title>
+<title>Moonlight Energy | Battery swapping infrastructure for commercial electric vehicles</title>
+<!--seo-->
 <link rel="canonical" id="canon" href="https://www.moonlightenergy.co.uk/">
+<meta property="og:site_name" content="Moonlight Energy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Moonlight Energy | Battery swapping infrastructure for commercial electric vehicles">
+<meta property="og:description" content="Moonlight Energy builds and operates battery swapping infrastructure that keeps commercial electric two and three wheelers moving, across Africa and Europe, starting in the UK and Nigeria.">
+<meta property="og:url" content="https://www.moonlightenergy.co.uk/">
+<meta property="og:image" content="https://www.moonlightenergy.co.uk/img/share/moonlight.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Moonlight Energy | Battery swapping infrastructure for commercial electric vehicles">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moonlight Energy | Battery swapping infrastructure for commercial electric vehicles">
+<meta name="twitter:description" content="Moonlight Energy builds and operates battery swapping infrastructure that keeps commercial electric two and three wheelers moving, across Africa and Europe, starting in the UK and Nigeria.">
+<meta name="twitter:image" content="https://www.moonlightenergy.co.uk/img/share/moonlight.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.moonlightenergy.co.uk/#org", "name": "Moonlight Energy Ltd", "alternateName": "Moonlight Energy", "url": "https://www.moonlightenergy.co.uk/", "logo": "https://www.moonlightenergy.co.uk/img/moonlight-logo.png", "email": "info@moonlightenergy.co.uk", "telephone": "+44 7577 083 300", "foundingDate": "2018", "address": {"@type": "PostalAddress", "streetAddress": "5705 Hampton Tower, 75 Marsh Wall", "addressLocality": "London", "postalCode": "E14 9TT", "addressCountry": "GB"}, "brand": {"@type": "Brand", "name": "Swap It", "url": "https://www.myswapit.com/"}, "description": "Moonlight Energy builds and operates battery swapping infrastructure that keeps commercial electric two and three wheelers moving, across Africa and Europe, starting in the UK and Nigeria."}, {"@type": "WebSite", "@id": "https://www.moonlightenergy.co.uk/#site", "url": "https://www.moonlightenergy.co.uk/", "name": "Moonlight Energy", "publisher": {"@id": "https://www.moonlightenergy.co.uk/#org"}}]}</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!--/seo-->
 <meta name="claude:search" content="A multi-page company website for Moonlight Energy, a battery swapping infrastructure company. Visitors read the company story, markets, platform and model, meet the team and board, read the blog and monthly newsletters, and find contact routes for investors, governments and partners. Dark navy and white corporate design with full-width photography.">
 <meta name="description" content="Moonlight Energy builds and operates battery swapping infrastructure that keeps commercial electric two and three wheelers moving, across Africa and Europe, starting in the UK and Nigeria.">
 <link rel="icon" type="image/png" href="img/favicon.png">
@@ -268,7 +286,7 @@ main[data-view].show{display:block}
 </header>
 
 <!-- ============ HOME ============ -->
-<main data-view="home">
+<main data-view="home" class="show" data-ssr>
  <section class="hero">
   <img src="img/hero-hubs.webp" alt="The two Swap It Energy Hubs: the tall e-bike Energy Hub and the wide e-moped Energy Hub">
   <div class="in"><div class="copy">
@@ -1107,7 +1125,7 @@ function route(){
 function metaFor(view,slug){
  const T={home:'Moonlight Energy | Battery swapping infrastructure for commercial electric vehicles',about:'About Us | Moonlight Energy',blog:'Blog and newsletters | Moonlight Energy',contact:'Contact Us | Moonlight Energy'};
  if(view==='blog'&&slug&&slug!=='brief'){ const it=(slug.startsWith('brief-')||slug.startsWith('africa-'))?briefs.find(n=>n.slug===slug):posts.find(x=>x.slug===slug);
-  if(it){ setMeta(it.title+' | Moonlight Energy',it.summary); return; } }
+  if(it){ const nl=it.month!==undefined; setMeta(nl?it.title+' | '+ename(it)+', '+bwhen(it):it.title+' | Moonlight Energy',it.summary); return; } }
  const D={about:'Moonlight Energy was founded in the UK in 2018. Meet the team and board building battery swapping infrastructure for commercial electric vehicles across Africa and Europe.',blog:'The Moonlight Brief and The Moonlight Brief Africa newsletters, company news and articles on battery swapping and electric mobility from Moonlight Energy.',contact:'Contact Moonlight Energy about investment, partnerships, Host sites, fleets and public sector projects.'};
  setMeta(T[view]||T.home,D[view]);
 }
