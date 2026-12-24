@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonlight Energy</title>
+<meta name="claude:search" content="A multi-page company website for Moonlight Energy, a battery swapping infrastructure company. Visitors read the company story, markets, platform and model, meet the team and board, read the blog and monthly newsletters, and find contact routes for investors, governments and partners. Dark navy and white corporate design with full-width photography.">
+<meta name="description" content="Moonlight Energy builds and operates battery swapping infrastructure that keeps commercial electric two and three wheelers moving, across Africa and Europe, starting in the UK and Nigeria.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jura:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#040F2A;--deep:#010D25;--blue:#1649FF;--sky:#29B1FD;--grey:#F3F3F3;--ink:#1b2236;--soft:#5a6478;--line:#dfe3ea;--max:1200px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.eyebrow,.btn,nav a{font-family:"Jura",system-ui,sans-serif;text-transform:uppercase}
+h1{font-size:clamp(36px,4.6vw,64px);line-height:1.02;font-weight:600;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,44px);line-height:1.08;font-weight:600}
+h3{font-size:20px;line-height:1.25;font-weight:700;letter-spacing:.02em}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.24em;color:var(--blue);margin-bottom:16px}
+.in{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.sec{padding:clamp(64px,8vw,112px) 0}
+.alt{background:linear-gradient(180deg,#f5f8ff 0%,#e8efff 100%)}
+.dark{background:radial-gradient(ellipse at 85% 0%,rgba(41,177,253,.22),transparent 55%),linear-gradient(140deg,#040F2A 0%,#081a4f 55%,#0b2bb8 120%);color:#fff}
+.dark .eyebrow{color:#7fa0ff}
+.dark p{color:#c6cbd8}
+.lead{font-size:20px;max-width:760px;margin-top:18px}
+.btn{display:inline-block;background:linear-gradient(100deg,#1649FF,#2a7dff 70%,#29B1FD);border-radius:999px;box-shadow:0 8px 24px rgba(22,73,255,.28);color:#fff;text-decoration:none;font-weight:600;font-size:16px;letter-spacing:.06em;padding:14px 30px;border:1px solid var(--blue);transition:.2s}
+.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn.line{background:transparent;color:var(--navy);border-color:var(--navy)}
+.dark .btn.line,.hero .btn.line{color:#fff;border-color:#fff}
+.btn.line:hover{background:var(--navy);color:#fff}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding:14px clamp(12px,3vw,28px);transition:padding .3s}
+.bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 12px 10px 24px;border-radius:999px;background:linear-gradient(100deg,rgba(4,15,42,.78),rgba(11,43,184,.62));border:1px solid rgba(255,255,255,.16);box-shadow:0 10px 40px rgba(1,13,37,.28);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);transition:background .3s,box-shadow .3s}
+header.scrolled{padding-top:8px}
+header.scrolled .bar{background:linear-gradient(100deg,rgba(4,15,42,.94),rgba(11,43,184,.88))}
+.logo img{height:40px;width:auto;display:block}
+nav{display:flex;gap:6px;align-items:center}
+nav a{text-decoration:none;font-size:15px;letter-spacing:.08em;color:#fff;font-weight:500;padding:10px 16px;border-radius:999px;position:relative;transition:background .2s,color .2s}
+nav>a:not(.cta):hover,.dd>a:hover{background:rgba(255,255,255,.1)}
+nav a.on:not(.cta){background:rgba(255,255,255,.14);color:#fff}
+nav a.on:not(.cta)::after{content:"";position:absolute;left:16px;right:16px;bottom:5px;height:2px;border-radius:2px;background:linear-gradient(90deg,#29B1FD,#7fa0ff)}
+nav a.cta{background:linear-gradient(100deg,#1649FF,#29B1FD);margin-left:8px;padding:11px 22px;box-shadow:0 6px 20px rgba(41,177,253,.35)}
+nav a.cta:hover{filter:brightness(1.08)}
+.dd{position:relative}
+.dd>a .car{display:inline-block;margin-left:6px;border:4px solid transparent;border-top-color:currentColor;transform:translateY(2px)}
+.dd .sub{position:absolute;top:100%;left:0;padding-top:12px;display:none}
+.dd:hover .sub,.dd:focus-within .sub{display:block}
+.sub a{display:flex;flex-direction:column;gap:2px;background:#fff;color:var(--navy);padding:14px 20px;min-width:240px;border-radius:14px;box-shadow:0 18px 40px rgba(4,15,42,.22);text-transform:none;letter-spacing:0;font-family:"DM Sans",system-ui,sans-serif}
+.sub a b{font-family:"Jura",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:15px;color:var(--blue)}
+.sub a span{font-size:13.5px;color:var(--soft)}
+.sub a:hover{background:#f1f5ff}
+.menu{display:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);cursor:pointer;position:relative}
+.menu i,.menu i::before,.menu i::after{position:absolute;left:12px;right:12px;height:2px;background:#fff;border-radius:2px;content:""}
+.menu i{top:21px}.menu i::before{left:0;right:0;top:-6px}.menu i::after{left:0;right:0;top:6px}
+#boardgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){#boardgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#boardgrid{grid-template-columns:1fr}}
+@media(max-width:860px){
+ .bar{position:relative;border-radius:22px}
+ nav{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;align-items:stretch;gap:4px;background:linear-gradient(160deg,#040F2A,#0b2bb8);padding:16px;border-radius:20px;box-shadow:0 18px 40px rgba(1,13,37,.35)}
+ nav.open{display:flex}
+ .dd .sub{position:static;display:block;padding:4px 0 6px}.sub a{min-width:0;box-shadow:none}
+ nav a.cta{margin:8px 0 0;text-align:center}
+ .menu{display:block}
+}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--deep)}
+.hero{background:radial-gradient(ellipse at 75% 45%,#0c2a6e 0%,#020a1e 65%)}
+.hero>img{position:absolute;right:0;bottom:0;width:50%;height:80%;object-fit:contain;object-position:right bottom}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(1,13,37,.6) 0%,rgba(1,13,37,0) 45%)}
+@media(max-width:860px){.hero>img{position:relative;width:100%;height:auto;order:2}.hero{flex-direction:column;align-items:stretch}}
+.hero .in{position:relative;z-index:1;width:100%;padding-top:150px;padding-bottom:clamp(60px,9vw,110px)}
+.hero .copy{max-width:600px}
+.hero .eyebrow{color:#fff;opacity:.9}
+.hero p{font-size:19px;margin-top:22px;color:#e6e9f0}
+.hero.short{min-height:62vh}
+
+.facts{background:linear-gradient(100deg,#040F2A 0%,#0b2bb8 55%,#1649FF 85%,#29B1FD 120%);color:#fff}
+.facts .in{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.facts div{padding:28px 22px;border-left:1px solid rgba(255,255,255,.12)}
+.facts div:first-child{border-left:0}
+.facts b{display:block;font-family:"Jura",system-ui,sans-serif;font-size:26px;font-weight:600;text-transform:uppercase}
+.facts span{font-size:14px;color:#aeb6c8}
+@media(max-width:820px){.facts .in{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0}}
+
+.quad{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);margin-top:44px}
+.quad div{background:#fff;padding:40px 36px;transition:background .3s}.quad div:hover{background:linear-gradient(160deg,#fff,#eef3ff)}
+.quad .eyebrow{margin-bottom:12px}
+.quad p{font-family:"Jura",system-ui,sans-serif;font-size:23px;line-height:1.3;font-weight:600;color:var(--navy)}
+@media(max-width:760px){.quad{grid-template-columns:1fr}}
+
+.split{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.split .pic{position:relative;min-height:340px}
+.split .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split .text{background:var(--grey);display:flex;align-items:center;padding:clamp(40px,6vw,88px)}
+.split .text p{margin-top:16px;color:var(--soft)}
+.split.flip .pic{order:2}
+.cap{position:absolute;left:14px;bottom:12px;font-size:12px;color:#fff;background:rgba(1,13,37,.6);padding:4px 10px;border-radius:3px}
+@media(max-width:860px){.split{grid-template-columns:1fr}.split.flip .pic{order:0}}
+
+.cols{display:grid;gap:28px;margin-top:44px}
+.cols.three{grid-template-columns:repeat(3,1fr)}
+.cols.two{grid-template-columns:1fr 1fr}
+.cols.five{grid-template-columns:repeat(5,1fr);gap:18px}
+@media(max-width:960px){.cols.five{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.cols.three,.cols.two{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);padding:30px 28px;border-radius:14px;transition:transform .25s,box-shadow .25s,border-color .25s}.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(22,73,255,.14);border-color:#b9cbff}
+.alt .card{border-color:#e4e7ee}
+.dark .card{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.14)}
+.card p{margin-top:12px;font-size:16px;color:var(--soft)}
+.dark .card p{color:#c6cbd8}
+.num{font-family:"Jura",system-ui,sans-serif;font-size:15px;font-weight:700;color:var(--blue);letter-spacing:.14em;margin-bottom:10px}
+.dark .num{color:#7fa0ff}
+
+.market{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.market article{background:#fff;border:1px solid var(--line)}
+.market article img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.market article div{padding:30px}
+.market ul{margin:16px 0 0;padding-left:18px;color:var(--soft);font-size:16px}
+.market li{margin-bottom:8px}
+@media(max-width:860px){.market{grid-template-columns:1fr}}
+.global{margin-top:28px;padding:28px 32px;border-radius:18px;background:linear-gradient(120deg,#040F2A,#0b2bb8 80%,#1649FF);color:#fff;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.global b{font-family:"Jura",system-ui,sans-serif;font-size:44px;font-weight:600;line-height:1}
+.global p{color:#c6cbd8;font-size:16px}
+@media(max-width:700px){.global{grid-template-columns:1fr}}
+.src{font-size:13px;color:var(--soft);margin-top:20px}
+.src a{color:var(--soft)}
+
+.net{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;margin-top:56px}
+.net svg{width:100%;height:auto}.nc{font-family:"Jura",system-ui,sans-serif;font-size:15px;font-weight:700;letter-spacing:.08em}
+.nd{cursor:pointer}.nd circle{fill:#0e1a3a;stroke:#7fa0ff;stroke-width:2;transition:.25s}.nd text{fill:#dbe3ff;font-size:14px;font-family:"DM Sans",system-ui,sans-serif}
+.nd.on circle,.nd:hover circle,.nd:focus circle{fill:#1649FF;stroke:#fff}
+.lk{stroke:rgba(127,160,255,.35);stroke-width:2;stroke-dasharray:6 6;animation:flow 1.6s linear infinite}.lk.on{stroke:#fff;stroke-dasharray:none}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.netinfo{border-left:3px solid var(--blue);padding-left:24px}.netinfo p{margin-top:10px}
+@media(max-width:860px){.net{grid-template-columns:1fr}}
+.grants{list-style:none;margin-top:4px}.grants li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);color:#fff;font-weight:600}
+.timeline{list-style:none;margin-top:40px;border-left:2px solid var(--blue)}
+.timeline li{position:relative;padding:0 0 30px 32px}
+.timeline li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--blue);border:3px solid #fff}
+.dark .timeline li::before{border-color:var(--navy)}
+.timeline b{font-family:"Jura",system-ui,sans-serif;text-transform:uppercase;font-size:15px;letter-spacing:.08em;color:#7fa0ff}
+.timeline p{margin-top:4px}
+
+.swapband{background:radial-gradient(ellipse at 80% 20%,rgba(255,255,255,.18),transparent 50%),linear-gradient(120deg,#081a4f,#0b2bb8 35%,#1649FF 70%,#29B1FD);color:#fff}
+.swapband .in{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.swapband p{color:#e7ecff;margin-top:14px}
+.swapband .btn{background:#fff;color:var(--blue);border-color:#fff}
+.swapband .btn:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media(max-width:860px){.swapband .in{grid-template-columns:1fr}}
+
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+@media(max-width:900px){.posts{grid-template-columns:1fr}}
+.post{border:1px solid var(--line);padding:30px 28px;display:flex;flex-direction:column;background:#fff;text-decoration:none}
+.post .meta{font-family:"Jura",system-ui,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.post h3{font-size:19px;color:var(--navy)}
+.post p{margin:14px 0 22px;font-size:15.5px;color:var(--soft);flex:1}
+.post .more{font-family:"Jura",system-ui,sans-serif;text-transform:uppercase;font-size:14px;letter-spacing:.1em;color:var(--navy);font-weight:600}
+.post:hover{border-color:var(--blue)}
+.filters{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+.filters button{font-family:"Jura",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:14px;padding:9px 18px;border:1px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.filters button.on{background:var(--navy);color:#fff}
+.empty{margin-top:30px;color:var(--soft)}
+.article{max-width:780px}
+.article h1{font-size:clamp(30px,4vw,48px)}
+.article .meta{font-family:"Jura",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:13px;color:var(--blue);margin:20px 0 34px}
+.article h2{font-size:24px;margin:40px 0 12px;text-transform:none;font-family:"DM Sans";font-weight:700;color:var(--navy)}
+.article p{margin:0 0 18px}
+.article ul{margin:0 0 20px 22px}
+.article li{margin-bottom:10px}
+.article li b{color:var(--navy)}
+.back{display:inline-block;margin-top:30px;font-family:"Jura",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:14px;text-decoration:none;color:var(--blue)}
+
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;position:relative;font-weight:600;font-size:18px;color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:8px;top:16px;font:400 28px/1 "Jura",system-ui,sans-serif;color:var(--blue)}
+details[open] summary::after{content:"−"}
+details p{padding:0 0 24px;color:var(--soft);max-width:860px}
+.faq{margin-top:40px}
+
+.cta{position:relative;color:#fff;overflow:hidden;background:var(--deep)}
+.cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.cta .in{position:relative;text-align:center;padding:clamp(80px,10vw,140px) 20px}
+
+/* people */
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,40px);margin-top:44px}
+.person img{width:100%;aspect-ratio:1;object-fit:cover}
+.person h3{margin-top:18px;font-size:22px}
+.person .role{font-family:"Jura",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:14px;color:var(--blue);margin:6px 0 10px}
+.dark .person .role{color:#7fa0ff}
+.person p:not(.role){font-size:15.5px;line-height:1.6;color:var(--soft)}
+.dark .person p:not(.role){color:#c6cbd8}
+@media(max-width:900px){.people{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.people{grid-template-columns:1fr}}
+
+.pagehead{background:radial-gradient(ellipse at 80% 10%,rgba(41,177,253,.3),transparent 50%),linear-gradient(140deg,#040F2A,#0a2266 70%,#1649FF 140%);color:#fff;padding:180px 0 clamp(56px,7vw,90px)}
+.pagehead .eyebrow{color:#7fa0ff}
+.pagehead p{color:#c6cbd8;max-width:760px;margin-top:18px;font-size:19px}
+
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.contact .card h3{margin-bottom:6px}
+.contact a{color:var(--blue);text-decoration:none}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+
+footer{background:#020814;color:#9aa3b6;font-size:15px;padding:56px 0 34px}
+footer .top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+footer img{height:52px;width:auto}
+footer nav{display:flex;position:static;flex-direction:column;gap:6px;background:none;padding:0;box-shadow:none;align-items:flex-start}
+footer nav a{color:#e3e6ee;font-size:14px}
+footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;line-height:1.7;color:#7d8597}
+footer a{color:#e3e6ee}
+
+main[data-view]{display:none}
+section[id],[id="team"],[id="board"]{scroll-margin-top:110px}
+main[data-view].show{display:block}
+
+  .formwrap{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;margin:56px 0;padding:40px;border-radius:22px;background:linear-gradient(135deg,#eef3ff,#fff 60%);border:1px solid #e3e9f7}
+  .formintro h2{margin-top:8px}
+  .formintro p{color:#4a5878;margin-top:14px}
+  .enq{display:grid;gap:18px}
+  .enq .frow{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .enq label{display:grid;gap:7px;font-size:13.5px;font-weight:600;color:#1a2440}
+  .enq label em{font-style:normal}.enq label em span{color:#1649FF;margin-left:3px}
+  .enq input,.enq select{height:48px}
+  .enq input,.enq select,.enq textarea{font:inherit;font-weight:400;font-size:15.5px;padding:12px 14px;border:1px solid #cfd8ee;border-radius:12px;background:#fff;color:#0d1530;transition:border-color .2s,box-shadow .2s}
+  .enq textarea{resize:vertical;min-height:140px}
+  .enq input:focus,.enq select:focus,.enq textarea:focus{outline:none;border-color:#1649FF;box-shadow:0 0 0 4px rgba(22,73,255,.12)}
+  .enq .bad{border-color:#d93a3a!important;box-shadow:0 0 0 4px rgba(217,58,58,.1)!important}
+  .enq .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:#4a5878}
+  .enq .chk .ct{color:#4a5878}
+  .enq .chk input{width:18px;height:18px;margin-top:2px;padding:0;flex:none}
+  .enq .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .fbar{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .fstatus{margin:0;font-size:14.5px;color:#4a5878}
+  .fstatus.ok{color:#137a3a;font-weight:600}.fstatus.err{color:#b42323}
+  .enq button[disabled]{opacity:.6;cursor:progress}
+  @media(max-width:900px){.formwrap{grid-template-columns:1fr;padding:26px;gap:24px}.enq .frow{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+ <div class="bar" id="bar">
+  <a class="logo" href="#home" aria-label="Moonlight Energy, home"><img src="img/logo-white.png" alt="Moonlight Energy" width="640" height="231"></a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i></button>
+  <nav id="nav" aria-label="Main">
+   <div class="dd"><a href="#home" data-link="home">Home<span class="car"></span></a><div class="sub"><a href="https://myswapit.com" target="_blank" rel="noopener"><b>Swap It ↗</b><span>Our battery swapping network for riders</span></a></div></div>
+   <a href="#blog" data-link="blog">Blog</a>
+   <a href="#about" data-link="about">About Us</a>
+   <a href="#contact" data-link="contact" class="cta">Contact Us</a>
+  </nav>
+ </div>
+</header>
+
+<!-- ============ HOME ============ -->
+<main data-view="home">
+ <section class="hero">
+  <img src="img/hero-hubs.webp" alt="The two Swap It Energy Hubs: the tall e-bike Energy Hub and the wide e-moped Energy Hub">
+  <div class="in"><div class="copy">
+   <div class="eyebrow">Battery swapping network</div>
+   <h1>Moonlight Energy keeps commercial electric vehicles moving.</h1>
+   <p>We build the infrastructure that replaces hours of charging downtime with a battery exchange in under two minutes, helping delivery riders, couriers and commercial fleets stay on the road and earning, across Africa and Europe.</p>
+   <div class="btns"><a class="btn" href="#contact">Partner with us</a><a class="btn line" href="#about">About Moonlight Energy</a></div>
+  </div></div>
+ </section>
+
+ <section class="facts" aria-label="Company at a glance">
+  <div class="in">
+   <div><b>2018</b><span>Founded in the United Kingdom</span></div>
+   <div><b>Live</b><span>Energy Hubs generating revenue in London and Kano</span></div>
+   <div><b>5 countries</b><span>UK, Nigeria, Kenya, Uganda and Tanzania</span></div>
+   <div><b>Growing</b><span>Expanding across Africa and Europe</span></div>
+  </div>
+ </section>
+
+ <section class="sec why" id="why" style="background:radial-gradient(circle at 100% 0%,#e3ecff 0,transparent 38%),radial-gradient(circle at 0% 100%,#eef4ff 0,transparent 35%)">
+  <style>
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);margin-top:44px}
+  .stats div{background:var(--navy);color:#fff;padding:30px 26px}
+  .stats b{display:block;font-family:"Jura",system-ui,sans-serif;font-size:clamp(34px,3.6vw,48px);font-weight:600;line-height:1}
+  .stats span{display:block;margin-top:12px;font-size:15px;color:#c6cbd8}
+  .press{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:56px}
+  .press div{border-top:3px solid var(--blue);padding-top:18px}
+  .press p{margin-top:10px;font-size:16px;color:var(--soft)}
+  .network{margin-top:56px;background:var(--grey);padding:clamp(30px,4vw,52px);display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center}
+  .network p{color:var(--ink);font-size:18px}
+
+  .info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:44px}
+  .ig{margin:0;background:linear-gradient(180deg,#fff,#f6f9ff);border:1px solid #dbe5ff;border-radius:18px;box-shadow:0 10px 30px rgba(22,73,255,.06);padding:28px;display:flex;flex-direction:column;gap:18px}
+  .ig figcaption{font-size:15.5px;color:var(--soft)}.ig figcaption b{color:var(--navy)}
+  .donut{width:180px;margin:0 auto}.donut .arc{transition:stroke-dasharray 1.4s ease}
+  .dn{font-family:"Jura",system-ui,sans-serif;font-size:40px;font-weight:700;fill:var(--navy)}.dl{font-size:12px;fill:var(--soft)}
+  .race{display:flex;flex-direction:column;gap:14px;justify-content:center}
+  .scale{display:flex;justify-content:space-between;font-size:11px;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:4px}
+  .tbar{position:relative;display:flex;border-radius:8px;overflow:visible;background:repeating-linear-gradient(90deg,#eef1f6 0 calc(16.666% - 1px),#dfe3ea calc(16.666% - 1px) 16.666%)}
+  .tbar .slow{background:linear-gradient(90deg,#8d97ad,#b9c0cf);border-radius:8px 0 0 8px}
+  .tbar .maybe{background:repeating-linear-gradient(45deg,#b9c0cf 0 6px,#d6dbe5 6px 12px);border-radius:0 8px 8px 0}
+  .tbar .fast{min-width:6px;background:linear-gradient(90deg,#1649FF,#29B1FD);border-radius:8px;box-shadow:0 0 12px rgba(41,177,253,.9)}
+  .ping{position:absolute;left:0;top:50%;width:14px;height:14px;margin:-7px 0 0 -4px;border-radius:50%;background:#29B1FD;opacity:.6;animation:ping 1.6s ease-out infinite}
+  @keyframes ping{to{transform:scale(2.6);opacity:0}}
+  .lane b.blue{color:var(--blue)}
+  .lane span{font-size:14px;color:var(--soft)}.lane b{font-family:"Jura",system-ui,sans-serif;font-size:20px;color:var(--navy)}
+  .tbar{height:18px;margin:6px 0}.tbar i{display:block;flex:0 0 auto;height:100%;width:0;transition:width 1.6s ease}
+  .big{min-height:180px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+  .big b{font-family:"Jura",system-ui,sans-serif;font-size:84px;line-height:1;color:var(--blue);font-weight:700}
+  .big span{margin-top:10px;font-size:15px;color:var(--soft);max-width:240px}
+  .ico{width:44px;height:44px;border-radius:50%;background:#e6edff;color:var(--blue);display:grid;place-items:center;margin-bottom:14px}
+  .ico svg{width:22px;height:22px}
+  .dark .ico{background:rgba(127,160,255,.15);color:#9db6ff}
+  @media(max-width:960px){.info{grid-template-columns:1fr}}
+    @media(max-width:960px){.stats,.press{grid-template-columns:1fr 1fr}.network{grid-template-columns:1fr}}
+  @media(max-width:520px){.stats,.press{grid-template-columns:1fr}}
+  </style>
+  <div class="in">
+   <div class="eyebrow">Why we exist</div>
+   <h2>Commercial electric vehicles need energy without downtime</h2>
+   <p class="lead">Two and three wheelers move people and goods across the world, and tens of millions more are sold every year. More than nine in ten still burn petrol or diesel. Our goal is to move that fleet to electric and to have Swap It Energy Hubs serving it, because for people who ride for a living, every hour spent charging is an hour without income.</p>
+   <div class="info">
+    <figure class="ig">
+     <svg viewBox="0 0 200 200" class="donut" role="img" aria-label="About 9% of the world's two and three wheelers were electric in 2024; about 91% still use petrol or diesel">
+      <circle cx="100" cy="100" r="78" fill="none" stroke="#dfe3ea" stroke-width="26"/>
+      <circle class="arc" cx="100" cy="100" r="78" fill="none" stroke="#1649FF" stroke-width="26" stroke-dasharray="0 490" data-to="44 490" transform="rotate(-90 100 100)"/>
+      <text x="100" y="98" text-anchor="middle" class="dn">91%</text>
+      <text x="100" y="124" text-anchor="middle" class="dl">still petrol or diesel</text>
+     </svg>
+     <figcaption><b>The opportunity.</b> Only about 9% of the world’s two and three wheelers were electric in 2024. The other 91% are the fleet we want to move to electric.</figcaption>
+    </figure>
+    <figure class="ig">
+     <div class="race">
+      <div class="scale"><span>0</span><span>1h</span><span>2h</span><span>3h</span><span>4h</span><span>5h</span><span>6h</span></div>
+      <div class="lane"><span>Charging at home</span><div class="tbar"><i class="slow" data-w="50%"></i><i class="maybe" data-w="50%"></i></div><b>3 to 6 hours</b></div>
+      <div class="lane"><span>Swapping at an Energy Hub</span><div class="tbar"><i class="fast" data-w="0.6%"></i><em class="ping"></em></div><b class="blue">under 2 minutes</b></div>
+     </div>
+     <figcaption><b>The time back.</b> On a six hour scale, a swap barely registers. That is the time riders get back to earn.</figcaption>
+    </figure>
+    <figure class="ig">
+     <div class="big"><b class="count" data-n="65" data-s="m">0m</b><span>new two wheelers sold worldwide in 2025, petrol and electric</span></div>
+     <figcaption><b>The scale.</b> Tens of millions of new two wheelers join the world’s roads every year. Each one needs energy.</figcaption>
+    </figure>
+   </div>
+   <div class="quad">
+    <div><div class="eyebrow">The problem</div><p>Commercial vehicles lose productive time and income while charging.</p></div>
+    <div><div class="eyebrow">The solution</div><p>Swap It provides rapid battery exchange through a network of modular swapping locations.</p></div>
+    <div><div class="eyebrow">The network</div><p>Designed to work across different vehicles and battery manufacturers rather than locking users into a single proprietary ecosystem.</p></div>
+    <div><div class="eyebrow">The opportunity</div><p>Fleet led demand, franchise deployment and recurring transactions provide a route towards a scalable network business.</p></div>
+   </div>
+   <div class="press">
+    <div><span class="ico" data-i="clock"></span><h3>Lost earnings</h3><p>Hours of charging downtime per vehicle mean lost earning time for riders and lost capacity for fleets.</p></div>
+    <div><span class="ico" data-i="shield"></span><h3>Safety at home</h3><p>Many riders have no safe way to charge at home, and London alone recorded 206 e-bike and e-scooter fires in 2025. Batteries charged in a monitored Energy Hub stay out of homes and shared buildings.</p></div>
+    <div><span class="ico" data-i="bolt"></span><h3>Fuel and power</h3><p>Where fuel prices are rising and grid power is unreliable, riders cannot depend on power at home to earn a living.</p></div>
+    <div><span class="ico" data-i="lock"></span><h3>Closed systems</h3><p>Proprietary charging ties riders and fleets to one manufacturer. An open network lets approved batteries and vehicles share the same infrastructure.</p></div>
+   </div>
+   <div class="network">
+    <h2 style="font-size:clamp(24px,2.6vw,34px)">From battery cabinet to network</h2>
+    <p>Our solution is not simply a battery cabinet. Our ambition is an open, interoperable network connecting vehicles, batteries, riders, fleets, locations, franchisees, manufacturers and transactions: the infrastructure and transaction layer for electric last mile transport. Every Energy Hub we add makes that network more useful to everyone on it.</p>
+   </div>
+   <p class="src">Sources: <a href="https://theicct.org/publication/global-two-and-three-wheeler-market-monitor-2025-aug26/" target="_blank" rel="noopener">ICCT Global two and three wheeler market monitor 2025</a>; <a href="https://www.iea.org/reports/global-ev-outlook-2025/trends-in-other-light-duty-electric-vehicles" target="_blank" rel="noopener">IEA Global EV Outlook 2025</a> (more than 9% of the global fleet was electric in 2024); charging time from Moonlight Energy’s own field experience.</p>
+  </div>
+ </section>
+
+ <section class="sec alt" id="hubs">
+  <style>
+  .tabs{display:flex;gap:10px;margin-top:34px;flex-wrap:wrap}
+  .tabs button{font-family:"Jura",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:15px;padding:12px 22px;border:1px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer;min-height:44px}
+  .tabs button[aria-selected=true]{background:var(--navy);color:#fff}
+  .hub{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center;margin-top:30px;background:#fff;border:1px solid var(--line);padding:clamp(24px,4vw,48px)}
+  .hub img{max-height:460px;width:auto;margin:0 auto;filter:drop-shadow(0 24px 30px rgba(4,15,42,.25))}
+  .hub[hidden]{display:none}
+  .specs{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);margin-top:22px}
+  .specs div{background:#fff;padding:16px 18px}.specs b{display:block;font-family:"Jura",system-ui,sans-serif;font-size:24px;color:var(--navy)}.specs span{font-size:14px;color:var(--soft)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.chips span{font-size:14px;background:#e6edff;color:#0b2bb8;padding:6px 12px;border-radius:30px}
+  .steps4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+  .st{background:#fff;border:1px solid var(--line);padding:24px;transition:.3s}
+  .st.on{border-color:var(--blue);box-shadow:0 12px 30px rgba(22,73,255,.15);transform:translateY(-4px)}
+  .st .ico{background:var(--blue);color:#fff}
+  .st p{margin-top:8px;font-size:15px;color:var(--soft)}
+  @media(max-width:860px){.hub{grid-template-columns:1fr}.steps4{grid-template-columns:1fr 1fr}}
+  </style>
+  <div class="in">
+   <div class="eyebrow">Our Energy Hubs</div>
+   <h2>Two Energy Hubs, one network</h2>
+   <p class="lead">Every Energy Hub charges, checks and monitors the batteries it holds, so riders always collect a full, healthy battery. Choose a hub to see how it is built.</p>
+   <div class="tabs" role="tablist" aria-label="Energy Hub type">
+    <button role="tab" id="t-ebike" aria-selected="true" aria-controls="p-ebike">E-bike Energy Hub</button>
+    <button role="tab" id="t-moped" aria-selected="false" aria-controls="p-moped">E-moped Energy Hub</button>
+   </div>
+   <div class="hub" role="tabpanel" id="p-ebike" aria-labelledby="t-ebike">
+    <img src="img/hub-ebike.webp" alt="The Swap It e-bike Energy Hub: a tall, slim unit with a canopy, touch screen and seven battery bays" loading="lazy">
+    <div>
+     <h3 style="font-size:26px">Tall, slim and quick to place</h3>
+     <p style="margin-top:12px;color:var(--soft)">Built for the e-bike riders who make up most of the delivery fleet. It stands on its own legs, fits in a small footprint and can be moved if a site needs to change.</p>
+     <div class="specs"><div><b>7</b><span>battery bays</span></div><div><b>1.9 m</b><span>high</span></div><div><b>60 × 55 cm</b><span>floor space</span></div><div><b>1</b><span>dedicated electrical circuit</span></div></div>
+    </div>
+   </div>
+   <div class="hub" role="tabpanel" id="p-moped" aria-labelledby="t-moped" hidden>
+    <img src="img/hub-moped.webp" alt="The Swap It e-moped Energy Hub: a wide unit with nine battery bays and a moped graphic" loading="lazy">
+    <div>
+     <h3 style="font-size:26px">Built for e-mopeds and motorcycles</h3>
+     <p style="margin-top:12px;color:var(--soft)">A wider unit for heavier e-moped batteries, with two plugs in every bay so it can serve more than one battery type.</p>
+     <div class="specs"><div><b>9</b><span>battery bays, two plugs each</span></div><div><b>1.69 m</b><span>high</span></div><div><b>1.34 m × 65 cm</b><span>floor space</span></div><div><b>1</b><span>dedicated electrical circuit</span></div></div>
+    </div>
+   </div>
+   <div class="chips" aria-label="Built into both Energy Hubs"><span>Fire resistant build</span><span>Aerosol fire suppression</span><span>Smoke and temperature detection</span><span>Remote monitoring</span><span>Interoperable batteries</span></div>
+   <h3 style="margin-top:56px;font-size:24px">How a swap works</h3>
+   <div class="steps4" id="steps4">
+    <div class="st"><span class="ico" data-i="scan"></span><h3>Scan</h3><p>Scan the Swap It app or the QR code.</p></div>
+    <div class="st"><span class="ico" data-i="swap"></span><h3>Swap</h3><p>Return the flat battery and collect a charged one.</p></div>
+    <div class="st"><span class="ico" data-i="lock"></span><h3>Secure</h3><p>Make sure the compartment is closed.</p></div>
+    <div class="st"><span class="ico" data-i="ride"></span><h3>Ride</h3><p>Back on the road in under two minutes.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="split" aria-label="Who we are">
+  <div class="pic"><img src="img/warehouse.jpg" alt="Both Swap It Energy Hubs with an electric moped and its rider" loading="lazy"><span class="cap">Illustrative render</span></div>
+  <div class="text"><div>
+   <div class="eyebrow">Who we are</div>
+   <h2>Infrastructure, not just a product</h2>
+   <p>We built the infrastructure that allows commercial electric vehicles to keep moving. We are mainly focused on electric two and three wheelers, which are increasingly used for delivery, courier and other high utilisation transport. For these customers, charging is not merely inconvenient: downtime has a direct economic cost.</p>
+   <p><b style="color:var(--navy)">Our mission:</b> to make electric mobility practical and affordable by giving commercial riders and fleets fast, reliable access to energy through a smart battery swapping network.</p>
+   <div class="btns"><a class="btn line" href="#about">Our story and team</a></div>
+  </div></div>
+ </section>
+
+ <section class="sec" id="markets">
+  <style>
+  .foot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:44px}
+  .foot article{border:1px solid var(--line);background:#fff;display:flex;flex-direction:column}
+  .foot img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .foot .ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),#123a9e);color:#fff;display:flex;align-items:flex-end;padding:20px;font-family:"Jura",system-ui,sans-serif;font-size:22px;font-weight:600;text-transform:uppercase;line-height:1.15}
+  .foot .ph.next{background:linear-gradient(135deg,#0b2bb8,var(--blue))}
+  .foot div.b{padding:22px 22px 26px}
+  .route{position:relative;margin-top:40px}
+  .route svg{position:absolute;left:0;right:0;top:0;width:100%;height:60px}
+  #routeline{transition:stroke-dashoffset 2.4s ease}
+  .route ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;position:relative;padding-top:48px}
+  .route li{text-align:center;position:relative}
+  .route li::before{content:"";display:block;width:18px;height:18px;border-radius:50%;margin:0 auto 10px;background:#fff;border:4px solid #9db6ff}
+  .route li.live::before{border-color:#11a45a;box-shadow:0 0 0 6px rgba(17,164,90,.15)}
+  .route b{display:block;font-family:"Jura",system-ui,sans-serif;text-transform:uppercase;font-size:15px;color:var(--navy)}
+  .route span{font-size:13px;color:var(--soft)}
+  @media(max-width:600px){.route ol{grid-template-columns:repeat(3,1fr)}.route svg{display:none}}
+  .global .growth{width:240px}
+  .growth{display:flex;align-items:flex-end;gap:18px;height:150px}
+  .growth div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+  .growth i{display:block;width:100%;background:#7fa0ff;height:0;transition:height 1.6s ease}
+  .growth div:last-child i{background:#fff}
+  .growth b{font-family:"Jura",system-ui,sans-serif;font-size:20px;margin-bottom:6px}
+  .growth span{font-size:13px;color:#aeb6c8;margin-top:6px}
+  .tag{display:inline-block;font-family:"Jura",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:700;padding:4px 10px;margin-bottom:12px;background:#e6edff;color:var(--blue)}
+  .tag.live{background:#dff5e8;color:#11663a}
+  .foot p{margin-top:10px;font-size:15.5px;color:var(--soft)}
+  @media(max-width:1000px){.foot{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.foot{grid-template-columns:1fr}}
+  </style>
+  <div class="in">
+   <div class="eyebrow">Where we operate</div>
+   <h2>One model, built to travel</h2>
+   <p class="lead">The UK and Nigeria are the first markets where we have put our model to work. They have different economic drivers but the same requirement: commercial vehicles need affordable energy without sacrificing productive operating time. We are now expanding across Africa and Europe.</p>
+   <div class="route" aria-label="Where Moonlight Energy operates">
+    <svg viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path id="routeline" d="M40 70 C 220 10, 330 110, 500 60 S 800 20, 960 70" fill="none" stroke="#1649FF" stroke-width="3" stroke-dasharray="1400" stroke-dashoffset="1400"/></svg>
+    <ol>
+     <li class="live"><b>United Kingdom</b><span>London · Live</span></li>
+     <li class="live"><b>Nigeria</b><span>Kano · Live</span></li>
+     <li><b>Kenya</b><span>Grants secured</span></li>
+     <li><b>Uganda</b><span>Grants secured</span></li>
+     <li><b>Tanzania</b><span>Grants secured</span></li>
+    </ol>
+   </div>
+   <div class="foot">
+    <article><img src="img/env-electric.jpg" alt="A delivery rider on an electric moped in London" loading="lazy" style="object-position:50% 40%"><div class="b"><span class="tag live">Live</span><h3>United Kingdom</h3><p>Our Energy Hub in Brentford, London, is live and generating revenue, and we are adding Host sites along busy rider routes across London.</p></div></article>
+    <article><img src="img/kano-station.jpg" alt="The Swap It Energy Hub in Tudun Wada, Kano State, Nigeria" loading="lazy"><div class="b"><span class="tag live">Live</span><h3>Nigeria</h3><p>We entered Nigeria in 2023. Our Energy Hubs in Kano are live and generating revenue, serving commercial motorcycle and tricycle operators.</p></div></article>
+    <article><div class="ph">Kenya<br>Uganda<br>Tanzania</div><div class="b"><span class="tag">Grants secured</span><h3>East Africa</h3><p>We have a presence in Kenya, Uganda and Tanzania, and have recently secured grants to establish and host Energy Hubs in these markets.</p></div></article>
+    <article><div class="ph next">Africa<br>and Europe</div><div class="b"><span class="tag">Expanding</span><h3>Next markets</h3><p>Each new market runs on the same network: Energy Hubs, software, interoperable batteries and local partners.</p></div></article>
+   </div>
+   <div class="global">
+    <div class="growth" aria-label="Electric two and three wheelers: about 85 million in 2024, 170 million expected by 2030"><div><b>~85m</b><i data-h="50%"></i><span>2024</span></div><div><b>170m</b><i data-h="100%"></i><span>2030</span></div></div>
+    <p>Electric two and three wheelers the IEA expects on the world’s roads by 2030, about double today. In the UK, about 14,000 of the 1.36 million licensed motorcycles were zero emission at the end of 2025; in Nigeria, a GET.invest study estimated about 5.1 million motorcycles from 2020 data.</p>
+   </div>
+   <p class="src">Sources: <a href="https://www.iea.org/reports/global-ev-outlook-2025/trends-in-other-light-duty-electric-vehicles" target="_blank" rel="noopener">IEA Global EV Outlook 2025</a>; <a href="https://www.gov.uk/government/statistics/vehicle-licensing-statistics-2025/vehicle-licensing-statistics-united-kingdom-2025" target="_blank" rel="noopener">Department for Transport vehicle licensing statistics 2025</a>; <a href="https://www.london-fire.gov.uk/news/2026-news/january/record-number-of-e-bike-and-e-scooter-fires-across-london-in-2025-as-brigade-calls-for-regulation-to-be-introduced" target="_blank" rel="noopener">London Fire Brigade, January 2026</a>; <a href="https://www.get-invest.eu/wp-content/uploads/2024/05/GET.invest-Market-Insights_Nigeria_Developer-Guide_PoweringElectric-Mobility.pdf" target="_blank" rel="noopener">GET.invest Nigeria e mobility guide</a>.</p>
+  </div>
+ </section>
+
+ <section class="sec dark" id="solution">
+  <div class="in">
+   <div class="eyebrow">Our solution</div>
+   <h2>One platform, three layers</h2>
+   <p class="lead">Our network combines modular battery swapping hardware, approved battery configurations, rider and operator software, fleet integration and battery management telemetry.</p>
+   <div class="cols three">
+    <div class="card"><div class="num">01 Hardware</div><h3>Energy Hubs and batteries</h3><p>Modular, fire safe battery swap cabinets deployed along high density rider routes, with interoperable batteries that work with many of the electric bikes, motorcycles and tricycles on the market.</p></div>
+    <div class="card"><div class="num">02 Software</div><h3>Apps and integration</h3><p>A rider app, a back office for franchise partners and a fleet API that connects to how operators already run their business.</p></div>
+    <div class="card"><div class="num">03 Data</div><h3>Battery telemetry</h3><p>Battery management data from every battery in the network, so each one can be tracked, checked and looked after.</p></div>
+   </div>
+   
+   <div class="net">
+    <svg viewBox="0 0 600 420" id="netsvg" role="img" aria-label="The Moonlight Energy network connects riders, fleets, Host sites, franchise partners, vehicle makers, battery makers, governments and software">
+     <g id="links"></g><g id="nodes"></g>
+     <circle cx="300" cy="210" r="62" fill="#1649FF"/>
+     <text x="300" y="204" text-anchor="middle" fill="#fff" class="nc">MOONLIGHT</text>
+     <text x="300" y="226" text-anchor="middle" fill="#fff" class="nc">ENERGY</text>
+    </svg>
+    <div class="netinfo"><div class="eyebrow">The network</div><h3 id="nettitle">Select any part of the network</h3><p id="nettext">Every new Energy Hub, rider, fleet and partner makes the network more useful to everyone already on it.</p></div>
+   </div>
+   <p class="lead" style="font-size:18px;margin-top:40px">We believe interoperability matters. Rather than requiring riders and fleets to remain inside a single manufacturer’s closed ecosystem, Moonlight Energy’s ambition is to build a common infrastructure and transaction network connecting vehicles, batteries, fleets, franchisees and manufacturers.</p>
+  </div>
+ </section>
+
+ <section class="sec alt" id="model">
+  <div class="in">
+   <div class="eyebrow">Our model</div>
+   <h2>Built with partners</h2>
+   <p class="lead">Moonlight Energy’s model combines fleet led demand with franchise and partner deployment. This allows local partners to contribute customers, locations, operations and potentially capital while Moonlight Energy provides the technology, systems, infrastructure and network.</p>
+   <div class="cols five">
+    <div class="card"><span class="ico" data-i="truck"></span><h3>Fleets</h3><p>Delivery and courier operators whose riders need energy without downtime.</p></div>
+    <div class="card"><span class="ico" data-i="building"></span><h3>Host sites</h3><p>Businesses and landlords that host an Energy Hub and earn a share of every swap.</p></div>
+    <div class="card"><span class="ico" data-i="hand"></span><h3>Franchise partners</h3><p>Local businesses that run Energy Hubs using our hardware, platform and brand.</p></div>
+    <div class="card"><span class="ico" data-i="factory"></span><h3>Manufacturers</h3><p>Vehicle and battery makers whose products join our open, tested network.</p></div>
+    <div class="card"><span class="ico" data-i="gov"></span><h3>Governments</h3><p>Cities and public bodies working on safer charging, cleaner air and jobs.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec partners" id="partners">
+  <style>
+  .partners{background:linear-gradient(180deg,#fff 0%,#eef3ff 100%)}
+  .pgrid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:40px}
+  .ptile{margin:0;flex:0 1 calc((100% - 90px)/6);min-width:150px;background:#fff;border:1px solid #e3e9f7;border-radius:16px;padding:22px 16px 16px;display:flex;flex-direction:column;align-items:center;gap:14px;box-shadow:0 2px 10px rgba(11,43,184,.05);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+  .ptile:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,43,184,.14);border-color:#b9c9f5}
+  .plogo{height:78px;width:100%;display:flex;align-items:center;justify-content:center}
+  .plogo img{max-height:78px;max-width:88%;width:auto;height:auto;object-fit:contain}
+  .ptile figcaption{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#5b6b8c;text-align:center;font-weight:600}
+  @media(max-width:1000px){.ptile{flex-basis:calc((100% - 54px)/4)}}
+  @media(max-width:640px){.ptile{flex-basis:calc((100% - 18px)/2);min-width:0}}
+  </style>
+  <div class="in">
+   <div class="eyebrow">Partners</div>
+   <h2>Our partners</h2>
+   <div class="pgrid">
+    <figure class="ptile"><div class="plogo"><img src="img/partners/innovate-uk.png" alt="Innovate UK logo" loading="lazy"></div><figcaption>Innovate UK</figcaption></figure>
+    <figure class="ptile"><div class="plogo"><img src="img/partners/cee.png" alt="CEE logo" loading="lazy"></div><figcaption>CEE</figcaption></figure>
+    <figure class="ptile"><div class="plogo"><img src="img/partners/powershelter.png" alt="PowerShelter logo" loading="lazy"></div><figcaption>PowerShelter</figcaption></figure>
+    <figure class="ptile"><div class="plogo"><img src="img/partners/vmoto.png" alt="Vmoto logo" loading="lazy"></div><figcaption>Vmoto</figcaption></figure>
+    <figure class="ptile"><div class="plogo"><img src="img/partners/hexup.png" alt="HexUp logo" loading="lazy"></div><figcaption>HexUp</figcaption></figure>
+    <figure class="ptile"><div class="plogo"><img src="img/partners/scapephoton.png" alt="ScapePhoton logo" loading="lazy"></div><figcaption>ScapePhoton</figcaption></figure>
+    <figure class="ptile"><div class="plogo"><img src="img/partners/pam-africa.png" alt="PAM Africa logo" loading="lazy"></div><figcaption>PAM Africa</figcaption></figure>
+    <figure class="ptile"><div class="plogo"><img src="img/partners/tula.png" alt="Tula Motors logo" loading="lazy"></div><figcaption>Tula Motors</figcaption></figure>
+    <figure class="ptile"><div class="plogo"><img src="img/partners/qoray.png" alt="Qoray Mobility logo" loading="lazy"></div><figcaption>Qoray Mobility</figcaption></figure>
+    <figure class="ptile"><div class="plogo"><img src="img/partners/fidelity-bank.png" alt="Fidelity Bank logo" loading="lazy"></div><figcaption>Fidelity Bank</figcaption></figure>
+    <figure class="ptile"><div class="plogo"><img src="img/partners/alternative-bank.png" alt="The Alternative Bank logo" loading="lazy"></div><figcaption>The Alternative Bank</figcaption></figure>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec sdg" id="impact">
+  <style>
+  .sdgs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:44px}
+  .sdgs article{padding:28px 24px;color:#fff}
+  .sdgs .s7{background:#c99a00}.sdgs .s13{background:#3f7e44}.sdgs .s11{background:#1b6fb5}.sdgs .s8{background:#0b2bb8}
+  .sdgs b{font-family:"Jura",system-ui,sans-serif;font-size:14px;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+  .sdgs h3{margin:10px 0 0;font-size:21px}
+  .sdgs p{margin-top:12px;font-size:15.5px;color:rgba(255,255,255,.92)}
+  @media(max-width:1000px){.sdgs{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.sdgs{grid-template-columns:1fr}}
+  </style>
+  <div class="in">
+   <div class="eyebrow">Clean energy and impact</div>
+   <h2>Committed to clean energy and the Sustainable Development Goals</h2>
+   <p class="lead">Moving the world’s two and three wheelers from petrol to electric is one of the fastest ways to cut transport emissions and clean the air in growing cities. Moonlight Energy’s work contributes directly to the United Nations Sustainable Development Goals.</p>
+   <div class="sdgs">
+    <article class="s7"><b>SDG 7</b><h3>Affordable and clean energy</h3><p>Affordable access to energy for riders and communities, including solar battery hubs developed through our Innovate UK Zero Emission Generators projects, which can power swapping where the grid is weak or absent.</p></article>
+    <article class="s13"><b>SDG 13</b><h3>Climate action</h3><p>Every rider who moves from a petrol bike to an electric one on our network takes tailpipe emissions off the road, and shared, monitored batteries make the most of every charge.</p></article>
+    <article class="s11"><h3 style="margin-top:0">Cleaner, safer cities</h3><p>Quieter streets, cleaner air and fewer batteries charging inside homes and shared buildings, where battery fires put lives at risk.</p></article>
+    <article class="s8"><h3 style="margin-top:0">Better livelihoods</h3><p>Riders spend less time charging and less money on fuel, so more of every working day turns into income.</p></article>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec dark" id="progress">
+  <div class="in" style="display:grid;grid-template-columns:1fr 1fr;gap:56px" id="progressgrid">
+   <div>
+    <div class="eyebrow">Where we are today</div>
+    <h2>A growing company with live revenue</h2>
+    <p class="lead" style="font-size:18px">Moonlight Energy is backed by Innovate UK grants and supported by angel investors. Our Energy Hubs are live and generating revenue in London and Kano, and we are expanding across Africa and Europe.</p>
+    <div class="eyebrow" style="margin-top:36px">Innovate UK grants won</div>
+    <ul class="grants"><li>Zero Emission Generators (ZE-Gen) Accelerator, Phases 2 and 3</li><li>Net Zero Pre-Commercialisation Support Fund</li><li>Feasibility Studies for Artificial Intelligence</li></ul>
+   </div>
+   <ul class="timeline">
+    <li><b>2018</b><p>Moonlight Energy is founded in the United Kingdom.</p></li>
+    <li><b>2023</b><p>We enter Nigeria.</p></li>
+    <li><b>Interoperable batteries</b><p>Our batteries are compatible with many of the electric bikes, motorcycles and tricycles on the market.</p></li>
+    <li><b>Partners</b><p>Memoranda of understanding in place with several partners and key vehicle makers.</p></li>
+    <li><b>Today</b><p>Energy Hubs live and generating revenue in Kano, Nigeria, and Brentford, London.</p></li>
+    <li><b>Next</b><p>Grants secured to establish and host Energy Hubs in Kenya, Uganda and Tanzania, as we expand across Africa and Europe.</p></li>
+   </ul>
+  </div>
+ </section>
+
+ <section class="sec swapband" id="swap-it">
+  <div class="in">
+   <div>
+    <div class="eyebrow" style="color:#fff;opacity:.85">Our rider brand</div>
+    <h2>Swap It</h2>
+    <p>Swap It is a battery swapping network that helps electric riders stay longer on the road. Its aim is to end long charging times and allow riders to exchange a flat battery for a fully charged one in under two minutes.</p>
+    <p>It serves riders on a Battery-as-a-Service model, where riders pay for energy, not the battery itself.</p>
+    <p>Active in Nigeria and the UK, Swap It is known for making electric mobility faster, cheaper and more practical.</p>
+   </div>
+   <div style="text-align:center"><div style="display:flex;justify-content:center;align-items:flex-end;gap:18px;margin-bottom:26px"><img src="img/hub-ebike.webp" alt="" style="height:220px;width:auto;filter:drop-shadow(0 18px 24px rgba(0,0,0,.3))"><img src="img/hub-moped.webp" alt="" style="height:170px;width:auto;filter:drop-shadow(0 18px 24px rgba(0,0,0,.3))"></div><a class="btn" href="https://myswapit.com" target="_blank" rel="noopener">Visit myswapit.com</a></div>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="in">
+   <div class="eyebrow">Blog and newsletters</div>
+   <h2>Stay up to date with innovation in energy</h2>
+   <div class="posts" id="latest"></div>
+   <div class="btns"><a class="btn line" href="#blog">All posts</a></div>
+  </div>
+ </section>
+
+ <section class="sec alt" id="faq">
+  <div class="in">
+   <div class="eyebrow">FAQs</div>
+   <h2>Frequently asked questions</h2>
+   <div class="faq" id="faqs"></div>
+  </div>
+ </section>
+
+ <section class="cta">
+  <img src="img/forecourt.jpg" alt="" loading="lazy">
+  <div class="in">
+   <div class="eyebrow" style="color:#fff">Investors, governments and partners</div>
+   <h2>Light the future with us</h2>
+   <div class="btns" style="justify-content:center"><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+ </section>
+</main>
+
+<!-- ============ ABOUT ============ -->
+<main data-view="about">
+ <section class="pagehead">
+  <div class="in">
+   <div class="eyebrow">About us</div>
+   <h1>We built the infrastructure that allows commercial electric vehicles to keep moving.</h1>
+   <p>We are mainly focused on electric two and three wheelers, which are increasingly used for delivery, courier and other high utilisation transport. For these customers, charging is not merely inconvenient: downtime has a direct economic cost.</p>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="in">
+   <div class="eyebrow">Personality snapshot</div>
+   <h2>Us, in a nutshell</h2>
+   <div class="cols three">
+    <div class="card"><div class="num">Belief</div><p style="color:var(--ink)">We believe interoperability matters. Rather than requiring riders and fleets to remain inside a single manufacturer’s closed ecosystem, Moonlight Energy’s ambition is to build a common infrastructure and transaction network connecting vehicles, batteries, fleets, franchisees and manufacturers.</p></div>
+    <div class="card"><div class="num">Market</div><p style="color:var(--ink)">Our initial markets are the UK and Africa. They present different economic drivers but share the same fundamental requirement: commercial vehicles need affordable energy without sacrificing productive operating time.</p></div>
+    <div class="card"><div class="num">Franchise</div><p style="color:var(--ink)">Moonlight Energy’s model combines fleet led demand with franchise and partner deployment. This allows local partners to contribute customers, locations, operations and potentially capital while Moonlight Energy provides the technology, systems, infrastructure and network.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="split flip">
+  <div class="pic"><img src="img/kano-station.jpg" alt="The Swap It Energy Hub in Tudun Wada, Kano State, Nigeria" loading="lazy"><span class="cap">Tudun Wada, Kano State</span></div>
+  <div class="text"><div>
+   <div class="eyebrow">Our story</div>
+   <h2>From London to Kano, and beyond</h2>
+   <p>Moonlight Energy Ltd was founded in the United Kingdom in 2018 and is headquartered in London.</p>
+   <p>We entered Nigeria in 2023. Today our Energy Hubs are live and generating revenue in Kano, Nigeria, and in Brentford, London. We have a presence in Kenya, Uganda and Tanzania, where we have recently secured grants to establish and host Energy Hubs, and we are expanding across Africa and Europe.</p>
+   <p>Moonlight Energy is an Innovate UK grant winner and is supported by angel investors.</p>
+   <p><b style="color:var(--navy)">Our mission:</b> to make electric mobility practical and affordable by giving commercial riders and fleets fast, reliable access to energy through a smart battery swapping network.</p>
+  </div></div>
+ </section>
+
+ <section class="sec" id="team">
+  <div class="in">
+   <div class="eyebrow">Meet the team</div>
+   <h2>Leadership team</h2>
+   <div class="people" id="teamgrid"></div>
+  </div>
+ </section>
+
+ <section class="sec dark" id="board">
+  <div class="in">
+   <div class="eyebrow">Governance</div>
+   <h2>Board of directors</h2>
+   <div class="people" id="boardgrid"></div>
+  </div>
+ </section>
+</main>
+
+<!-- ============ BLOG ============ -->
+<main data-view="blog">
+ <section class="pagehead" id="bloghead">
+  <div class="in">
+   <div class="eyebrow">Blog and newsletters</div>
+   <h1>Stay inspired by innovation</h1>
+   <p>Our monthly newsletters, company news and articles on battery swapping and electric mobility.</p>
+  </div>
+ </section>
+ <section class="sec" id="bloglist">
+  <div class="in">
+   <div class="filters" id="filters" role="group" aria-label="Filter posts">
+    <button class="on" data-f="all">All</button><button data-f="Newsletter">Newsletters</button><button data-f="Article">Articles</button>
+   </div>
+   <div class="posts" id="allposts"></div>
+   <div class="brief" id="brief">
+  <style>
+  .brief{margin-top:48px}
+  .brief .bhead{margin-bottom:28px}
+  .brief .bhead p{margin-top:10px;color:var(--soft);font-size:18px}
+  .btools{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:space-between;padding-bottom:28px;border-bottom:1px solid var(--line)}
+  .bsearch{position:relative;display:block;flex:1 1 320px;max-width:460px}
+  .bsearch svg{position:absolute;left:16px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--soft);pointer-events:none}
+  .bsearch input{width:100%;font:inherit;font-size:16px;padding:13px 16px 13px 46px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+  .bsearch input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(22,73,255,.12)}
+  .years{display:flex;flex-wrap:wrap;gap:8px}
+  .years button{font:inherit;font-size:14px;font-weight:600;letter-spacing:.04em;padding:9px 20px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:.2s}
+  .years button:hover{border-color:var(--blue);color:var(--blue)}
+  .years button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+  .bcount{margin:22px 0 0;font-size:14px;color:var(--soft)}
+  .feat{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:0;margin-top:22px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#f3f6ff,#fff 65%);box-shadow:0 10px 30px rgba(4,15,42,.06)}
+  .feat .cv{background:linear-gradient(160deg,#0b2bb8,#1649FF 55%,#29B1FD);padding:36px;display:flex;align-items:center;justify-content:center}
+  .feat .cv img{width:min(100%,330px);aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:8px;box-shadow:0 24px 50px rgba(1,13,37,.4);background:#fff}
+  .feat .tx{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center}
+  .tag{display:inline-flex;align-self:flex-start;gap:8px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);background:#e6edff;border-radius:999px;padding:6px 12px}
+  .when{display:block;margin-top:18px;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+  .feat h2{margin-top:8px;font-size:clamp(26px,3vw,38px);line-height:1.15}
+  .feat p{margin-top:14px;color:var(--soft);font-size:17px}
+  .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .acts .btn{padding:12px 24px;font-size:15px}
+  .acts .btn.line{background:#fff}
+  .acts .btn.line:hover{background:var(--navy)}
+  .bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:40px}
+  .nl{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;transition:transform .25s,box-shadow .25s,border-color .25s}
+  .nl:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(22,73,255,.14);border-color:#b9cbff}
+  .nl .cv{display:block;background:linear-gradient(160deg,#eaf0ff,#f7f9ff);padding:22px 22px 0;border:0;cursor:pointer;width:100%}
+  .nl .cv img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:6px 6px 0 0;box-shadow:0 -2px 18px rgba(4,15,42,.12);background:#fff}
+  .nl .bd{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+  .nl .when{margin-top:0;color:var(--blue)}
+  .nl h3{margin-top:8px;font-size:21px;line-height:1.25}
+  .nl p{margin-top:10px;color:var(--soft);font-size:15.5px;flex:1}
+  .nl .acts{margin-top:20px;gap:10px}
+  .nl .acts .btn{flex:1 1 0;text-align:center;padding:11px 14px;font-size:14px;letter-spacing:.03em;white-space:nowrap}
+  .bempty{margin-top:40px;padding:48px;text-align:center;border:1px dashed var(--line);border-radius:16px;color:var(--soft)}
+    @media(max-width:1000px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:1fr}.feat .cv img{width:min(70%,300px)}}
+  @media(max-width:640px){.bgrid{grid-template-columns:1fr}.btools{flex-direction:column;align-items:stretch}.bsearch{flex:none;width:100%;max-width:none}.feat .cv{padding:26px}.acts .btn{flex:1 1 auto;text-align:center}}
+
+  .ccard{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;overflow:hidden;color:#fff;text-align:center;background:radial-gradient(120% 90% at 85% 10%,#29B1FD 0%,rgba(41,177,253,0) 55%),linear-gradient(150deg,#040F2A 0%,#0b2bb8 55%,#1649FF 100%)}
+  .ccard::before{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.22);border-radius:6px;pointer-events:none}
+  .ccard .cm{font-family:"Jura",system-ui,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em;line-height:1}
+  .ccard .cy{font-weight:600;letter-spacing:.42em;padding-left:.42em;color:#bfe6ff;line-height:1}
+  .feat .cv{padding:0;align-items:stretch;justify-content:stretch;background:none}
+  .feat .ccard{width:100%;height:100%;min-height:100%;aspect-ratio:4/3}
+  .feat .ccard{container-type:inline-size}
+  .feat .ccard .cm{font-size:calc(78cqw / (var(--len,7) * .82))}
+  .feat .ccard .cy{font-size:5.2cqw;margin-top:2.4cqw}
+  .nl .cv{padding:0}
+  .nl .ccard{width:100%;aspect-ratio:4/3}
+  .nl .ccard .cm{font-size:clamp(28px,3vw,38px)}
+  .nl .ccard .cy{font-size:18px;margin-top:8px}
+  .feat .cv,.nl .cv{transition:filter .25s}.feat .cv:hover,.nl .cv:hover{filter:brightness(1.08)}
+  a.cv,a.cv:hover{text-decoration:none;color:#fff}
+  #article h1+p,#article h1+h2{margin-top:28px}
+  .eds{display:inline-flex;flex-wrap:wrap;gap:4px;padding:5px;margin-bottom:22px;border:1px solid var(--line);border-radius:999px;background:#f5f7fc}
+  .eds button{font:inherit;font-size:14px;font-weight:600;letter-spacing:.02em;padding:10px 20px;border:0;border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;transition:.2s}
+  .eds button:hover{color:var(--blue)}
+  .eds button.on{background:linear-gradient(100deg,#1649FF,#2a7dff 70%,#29B1FD);color:#fff;box-shadow:0 6px 16px rgba(22,73,255,.25)}
+  .ccard .ced{position:absolute;top:22px;left:22px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff}
+  .soon{margin-top:22px;padding:56px 24px;text-align:center;border:1px dashed #b9cbff;border-radius:20px;background:linear-gradient(135deg,#f3f6ff,#fff 70%)}
+  .soon b{display:block;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue)}
+  .soon h3{margin-top:10px;font-size:26px}
+  .soon p{margin-top:8px;color:var(--soft)}
+  @media(max-width:640px){.eds{display:flex;border-radius:18px}.eds button{flex:1 1 100%}}
+  .brief .bhead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .subbtn{flex:none}
+  .subband{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:44px;padding:30px 34px;border-radius:20px;color:#fff;background:radial-gradient(120% 120% at 90% 0%,#29B1FD 0%,rgba(41,177,253,0) 55%),linear-gradient(120deg,#040F2A,#0b2bb8 60%,#1649FF)}
+  .subband b{display:block;font-size:22px;letter-spacing:.02em}
+  .subband p{margin-top:6px;color:rgba(255,255,255,.85)}
+  .subband .btn{background:#fff;color:var(--blue);border-color:#fff}
+  .subband .btn:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .submod{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(1,13,37,.72);backdrop-filter:blur(5px)}
+  .submod[hidden]{display:none}
+  .subcard{position:relative;width:min(100%,520px);max-height:calc(100vh - 40px);overflow:auto;background:#fff;border-radius:22px;padding:36px clamp(22px,4vw,40px);box-shadow:0 30px 80px rgba(1,13,37,.45)}
+  .subcard h2{font-size:clamp(24px,3vw,30px)}
+  .subintro{margin:8px 0 22px;color:var(--soft)}
+  .subx{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;cursor:pointer;color:var(--ink)}
+  .subx:hover{border-color:var(--blue);color:var(--blue)}
+  .subend{margin-top:48px;padding-top:28px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .subend p{margin:0;color:var(--soft)}
+  .lirows{margin-top:22px;padding-top:6px;border-top:1px solid var(--line)}
+  .lirow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;font-size:14.5px;color:var(--soft)}
+  .lirow[hidden]{display:none}
+  .libtn{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:#0A66C2;color:#fff;text-decoration:none;font-weight:600;font-size:12.5px;line-height:1.3;transition:.2s}
+  .libtn:hover{background:#004182;color:#fff}
+  .libtn svg{width:16px;height:16px}
+  .fstatus.ok .libtn{margin-top:10px}
+  .afig{margin:30px 0}.afig img{width:100%;height:auto;border-radius:12px;display:block}
+  .nl .acts .btn,.feat .acts .btn{flex:0 0 auto}
+  </style>
+    <div class="bhead">
+     <div>
+      <h2>The Moonlight Brief</h2>
+      <p>Stay updated with our monthly insights, updates, and stories.</p>
+     </div>
+     <button type="button" class="btn subbtn" data-sub>Subscribe</button>
+    </div>
+   <div class="eds" id="eds" role="group" aria-label="Choose a newsletter"><button type="button" data-e="all" class="on" aria-pressed="true">All</button><button type="button" data-e="uk" aria-pressed="false">The Moonlight Brief (UK)</button><button type="button" data-e="africa" aria-pressed="false">The Moonlight Brief Africa</button></div>
+   <div class="btools">
+    <label class="bsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="bq" placeholder="Search newsletters" aria-label="Search newsletters"></label>
+    <div class="years" id="years" role="group" aria-label="Filter by year"></div>
+   </div>
+   <p class="bcount" id="bcount" aria-live="polite"></p>
+   <div id="bfeat"></div>
+   <div class="bgrid" id="bgrid"></div>
+   <div class="subband">
+    <div><b>Never miss an issue</b><p>Get new articles and newsletters from Moonlight Energy straight to your inbox.</p></div>
+    <button type="button" class="btn" data-sub>Subscribe</button>
+   </div>
+   </div>
+  </div>
+ </section>
+ <div class="submod" id="submod" hidden role="dialog" aria-modal="true" aria-labelledby="subtitle">
+  <div class="subcard">
+   <button type="button" class="subx" id="subx" aria-label="Close">×</button>
+   <div class="eyebrow">Subscribe</div>
+   <h2 id="subtitle">Get our latest updates</h2>
+   <p class="subintro">Receive new articles and newsletters from Moonlight Energy by email.</p>
+   <form id="subform" class="enq" novalidate>
+    <label><em>Full name<span>*</span></em><input name="name" autocomplete="name" required></label>
+    <label><em>Email<span>*</span></em><input name="email" type="email" autocomplete="email" required></label>
+    <label><em>Country<span>*</span></em><input name="country" autocomplete="country-name" required></label>
+    <label><em>Newsletter</em><select name="newsletter"><option>Both</option><option>The Moonlight Brief (UK)</option><option>The Moonlight Brief Africa</option></select></label>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="chk"><input type="checkbox" name="consent" required><span class="ct">I agree to receive emails from Moonlight Energy. I can unsubscribe at any time.</span></label>
+    <div class="fbar"><button class="btn" type="submit" id="subsend">Subscribe</button><p class="fstatus" id="substatus" role="status" aria-live="polite"></p></div>
+   </form>
+   <div class="lirows">
+    <div class="lirow" id="liuk"><span>Also read The Moonlight Brief (UK) on LinkedIn</span><a class="libtn" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7478027019205767168" target="_blank" rel="noopener">Subscribe on LinkedIn</a></div>
+    <div class="lirow" id="liaf"><span>Also read The Moonlight Brief Africa on LinkedIn</span><a class="libtn" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7483156183332261888" target="_blank" rel="noopener">Subscribe on LinkedIn</a></div>
+   </div>
+  </div>
+ </div>
+ <section class="sec" id="blogpost" hidden>
+  <div class="in"><article class="article" id="article"></article></div>
+ </section>
+</main>
+
+<!-- ============ CONTACT ============ -->
+<main data-view="contact">
+ <section class="pagehead">
+  <div class="in">
+   <div class="eyebrow">Contact us</div>
+   <h1>Talk to Moonlight Energy</h1>
+   <p>We work with investors, governments, cities, fleets, Host sites, franchise partners and vehicle and battery makers. Tell us who you are and we will put you in touch with the right person.</p>
+  </div>
+ </section>
+ <section class="sec">
+  <div class="in">
+   <div class="cols three" style="margin-top:0">
+    <div class="card"><div class="num">Investors</div><h3>Investor relations</h3><p>For information about investing in Moonlight Energy.</p><div class="btns" style="margin-top:20px"><a class="btn" href="#contact" data-enq="Investor">Send an enquiry</a></div><p class="note">Investment material is shared only with certified high net worth, self-certified sophisticated or professional investors.</p></div>
+    <div class="card"><div class="num">Public sector</div><h3>Governments and cities</h3><p>For public bodies working on safer charging, electric mobility and clean transport.</p><div class="btns" style="margin-top:20px"><a class="btn" href="#contact" data-enq="Government or public sector">Send an enquiry</a></div></div>
+    <div class="card"><div class="num">Partners</div><h3>Fleets, sites and manufacturers</h3><p>For fleets, Host sites, franchise partners and vehicle and battery makers.</p><div class="btns" style="margin-top:20px"><a class="btn" href="#contact" data-enq="Partnership">Send an enquiry</a></div></div>
+   </div>
+   <div class="formwrap" id="enquiry">
+    <div class="formintro">
+     <div class="eyebrow">Send us a message</div>
+     <h2>Make an enquiry</h2>
+     <p>Fill in the form and your message goes straight to our team at info@moonlightenergy.co.uk.</p>
+    </div>
+    <form id="enqform" class="enq" novalidate>
+     <div class="frow">
+      <label><em>Full name<span>*</span></em><input name="name" autocomplete="name" required></label>
+      <label><em>Email<span>*</span></em><input name="email" type="email" autocomplete="email" required></label>
+     </div>
+     <div class="frow">
+      <label><em>Phone</em><input name="phone" type="tel" autocomplete="tel"></label>
+      <label><em>Organisation</em><input name="organisation" autocomplete="organization"></label>
+     </div>
+     <div class="frow">
+      <label><em>Enquiry type<span>*</span></em><select name="enquiry_type" required><option value="">Choose one</option><option>Investor</option><option>Government or public sector</option><option>Partnership</option><option>Fleet or delivery operator</option><option>Host site</option><option>Franchise</option><option>Media</option><option>Other</option></select></label>
+      <label><em>Country</em><input name="country" autocomplete="country-name"></label>
+     </div>
+     <label><em>Message<span>*</span></em><textarea name="message" rows="6" required></textarea></label>
+     <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+     <label class="chk"><input type="checkbox" name="consent" required><span class="ct">I agree that Moonlight Energy may use these details to reply to my enquiry.</span></label>
+     <div class="fbar"><button class="btn" type="submit" id="enqsend">Send message</button><p class="fstatus" id="enqstatus" role="status" aria-live="polite"></p></div>
+    </form>
+   </div>
+   <div class="contact">
+    <div class="card"><h3>Email</h3><p><a href="mailto:info@moonlightenergy.co.uk">info@moonlightenergy.co.uk</a></p><h3 style="margin-top:24px">Telephone</h3><p><a href="tel:+447577083300">+44 7577 083 300</a></p><p class="note">Riders using Swap It can find help at <a href="https://myswapit.com" target="_blank" rel="noopener">myswapit.com</a>.</p></div>
+    <div class="card"><h3>Headquarters</h3><p>5705 Hampton Tower, 75 Marsh Wall, London E14 9TT, United Kingdom</p><h3 style="margin-top:24px">Lagos office</h3><p>15 Molade Okoya Thomas, off Adeniyi Jones, Ikeja, Lagos State, Nigeria</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="in">
+  <div class="top">
+   <div><img src="img/logo-white.png" alt="Moonlight Energy" width="640" height="231"><p style="margin-top:14px;max-width:340px">Battery swapping infrastructure for commercial electric vehicles across Africa and Europe.</p></div>
+   <nav aria-label="Footer"><a href="#home">Home</a><a href="https://myswapit.com" target="_blank" rel="noopener">Swap It</a><a href="#blog">Blog</a><a href="#about">About Us</a><a href="#contact">Contact Us</a></nav>
+   <div>info@moonlightenergy.co.uk<br>+44 7577 083 300<br>5705 Hampton Tower, 75 Marsh Wall<br>London E14 9TT</div>
+  </div>
+  <div class="legal">Moonlight Energy Ltd, registered in England and Wales, company number 11636026. Registered office: 5705 Hampton Tower, 75 Marsh Wall, London E14 9TT. Swap It is a trading name of Moonlight Energy Ltd. Images marked illustrative are concept renders.</div>
+ </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* FAQs */
+const faqs=[
+ ["What is Moonlight Energy?","Moonlight Energy Ltd is a UK incorporated clean energy and EV infrastructure company, founded in 2018 and registered in England and Wales (company number 11636026). We develop and operate Swap It, a battery swapping network for electric two and three wheelers and last mile delivery fleets, with Energy Hubs live in the UK and Nigeria, a presence in Kenya, Uganda and Tanzania, and plans to expand across Africa and Europe."],
+ ["What is Swap It?","Swap It is Moonlight Energy’s battery swapping network and rider brand. Riders exchange a flat battery for a fully charged one at a Swap It Energy Hub instead of waiting hours to charge. Riders can find out more at myswapit.com."],
+ ["How does the battery swap process work?","Scan, Swap, Secure, Ride. The rider scans in with the Swap It app or the QR code, returns the flat battery and collects a charged one, makes sure the compartment is closed, and rides on."],
+ ["Where are the Energy Hubs located?","Our Energy Hubs are live and generating revenue in Kano, Nigeria, and in Brentford, London. We have recently secured grants to establish and host Energy Hubs in Kenya, Uganda and Tanzania. In the UK we are focused on London, placing Energy Hubs on Host sites along busy rider routes."],
+ ["How long does the battery swap take?","Under two minutes."],
+ ["Is the network compatible with all electric vehicles?","Our network is designed to work across different vehicles and battery manufacturers rather than locking users into a single proprietary ecosystem. Our batteries are interoperable and compatible with many of the electric bikes, motorcycles and tricycles on the market. Fleets and manufacturers should contact us to confirm support for a specific vehicle."],
+ ["How do I sign up for the swap service?","Riders sign up through the Swap It app. Details are at myswapit.com. Fleets, Host sites, franchise partners and manufacturers can contact us directly."],
+ ["What are the costs involved?","In London, riders pay £5 per swap with a one week subscription for five swaps, paid in the app. In Kano, a swap costs ₦3,500. Terms for fleets, Host sites and partners are agreed with us directly."],
+ ["What are the Energy Hubs’ operating hours?","Energy Hubs are self service units on Host sites, so access follows each site’s arrangements. Contact us for details of a specific location."],
+ ["What if I encounter an issue during a swap?","Riders can get help through the Swap It app, or by emailing info@moonlightenergy.co.uk."],
+ ["How sustainable is Moonlight Energy’s solution?","Moonlight Energy is committed to sustainability by promoting clean energy and reducing the environmental impact of transportation through efficient and reusable battery systems."]
+];
+$('faqs').innerHTML=faqs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+
+/* People (bios as in the Moonlight Energy data room) */
+const team=[
+ ["emmanuel","Emmanuel Igbinovia","Founder","Environmental engineer and innovation lead with prior scale-ups and exits. Holds qualifications from Imperial College London, INSEAD and Cranfield. Leads Moonlight Energy's overall strategy, fundraising, investor relations, and the technology and partnerships agenda. Based in London."],
+ ["stephen-bee","Stephen Bee","COO UK","Experienced senior operational leader in transportation startups, including a prior exit in the transport space. Oversees UK operations, deployment, supply chain, and the franchisee onboarding playbook. Based in the UK."],
+ ["kizito","Kizito Obiakonwa","COO / VP Africa","Engineer and project leader; ex-Interswitch, where he drove technology innovation and operational excellence across Africa. Leads all Nigerian operations: battery shipping logistics, deployment, land acquisition. Based in Nigeria."],
+ ["steven","Steven James","Commercial Director","At Moonlight Energy, Steven leads commercial strategy, sales execution, strategic partnerships and market development across the UK. He supports revenue growth, customer acquisition, investor engagement and go to market execution, drawing on decades of experience in business development, organisational growth and commercial transformation."],
+ ["amarachi","Amarachi C. Agbugba","Social Media & Content Strategist","Leads social media, content and rider communications, supporting stakeholder engagement and customer acquisition activity across Moonlight Energy and Swap It."],
+ ["solomon","Solomon O. Imafidon","Head of IT & Business Operations","Leads Moonlight Energy’s business systems, automation, operational reporting and KPI tracking, supporting coordination across the UK and Nigerian operations."]
+];
+const board=[
+ ["ian","Ian Hobday","Non-Executive Chair","Seasoned international leader with a proven track record in driving growth and transformation, helping complex organisations scale. Chairs the Moonlight Energy board."],
+ ["rosie","Rosie Bailey","Acting President / NED","Logistics specialist; former CitySprint Commercial Director, where she led the sales transformation that delivered double digit growth to PE exit. Plays an active role on investor outreach, commercial pipeline development, and Nigeria coordination."],
+ ["emma","Emma Blackley","Non-Executive Director","Ex-KPMG and investment banking leader; expert in global partnerships and strategic growth initiatives. Brings capital markets perspective to the board and supports investor engagement."],
+ ["clive","Clive Southwell","Non-Executive Director","Sales Director at Enel X; previously led EV strategy at Liberty and was the Mitsubishi i-MiEV lead. Brings deep UK EV and energy network relationships and is a key adviser on the forecourt channel strategy."]
+];
+const card=([f,n,r,b])=>`<article class="person"><img src="img/team/${f}.jpg" alt="${esc(n)}" width="576" height="576" loading="lazy"><h3>${esc(n)}</h3><p class="role">${esc(r)}</p><p>${esc(b)}</p></article>`;
+$('teamgrid').innerHTML=team.map(card).join('');
+$('boardgrid').innerHTML=board.map(card).join('');
+
+/* Blog: posts live in blog/posts.json, newest first */
+let posts=[];
+const fmt=d=>d?new Date(d+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}):'From our archive';
+const tile=p=>`<a class="post" href="#blog/${encodeURIComponent(p.slug)}"><div class="meta">${esc(p.category)} · ${esc(fmt(p.date))}</div><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><span class="more">Read ${p.category==='Newsletter'?'newsletter':'article'}</span></a>`;
+let filter='all';
+function list(){
+ const shown=posts.filter(p=>filter==='all'||p.category===filter);
+ $('allposts').innerHTML=shown.length?shown.map(tile).join(''):'<p class="empty">No posts here yet.</p>';
+}
+function renderLatest(){ $('latest').innerHTML=posts.slice(0,3).map(tile).join(''); }
+function renderPost(slug){
+ const p=posts.find(x=>x.slug===slug);
+ if(!p){$('article').innerHTML='<p>That post could not be found.</p><a class="back" href="#blog">Back to the blog</a>';return;}
+ let html=`<a class="back" href="#blog" style="margin:0 0 24px">← All posts</a><h1>${esc(p.title)}</h1><div class="meta">${esc(p.category)} · ${esc(fmt(p.date))}</div>`;
+ if(p.image) html+=`<img src="${esc(p.image)}" alt="" style="margin-bottom:30px">`;
+ let inList=false;
+ for(const [t,txt] of p.body){
+  if(t==='li'){ if(!inList){html+='<ul>';inList=true;} const m=String(txt).match(/^([^:]{2,80}):\s(.*)$/); html+='<li>'+(m?`<b>${esc(m[1])}:</b> ${esc(m[2])}`:esc(txt))+'</li>'; continue; }
+  if(inList){html+='</ul>';inList=false;}
+  html+= t==='h'?`<h2>${esc(txt)}</h2>`:`<p>${esc(txt)}</p>`;
+ }
+ if(inList) html+='</ul>';
+ html+='<a class="back" href="#blog">← Back to all posts</a>';
+ $('article').innerHTML=html;
+}
+/* The Moonlight Brief: newsletters live in newsletters/newsletters.json */
+let briefs=[], byear='all', bq='', bed='all';
+const EDN={uk:'The Moonlight Brief',africa:'The Moonlight Brief Africa'};
+const ename=n=>EDN[n.edition]||EDN.uk;
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const bwhen=n=>MONTHS[n.month-1]+' '+n.year;
+const hit=(txt)=>!bq||txt.toLowerCase().includes(bq);
+function nlActs(n){return `<div class="acts"><a class="btn" href="#blog/${esc(n.slug)}">Read Online</a></div>`;}
+function renderBriefs(){
+ const pool=briefs.filter(n=>bed==='all'||(n.edition||'uk')===bed);
+ const shown=pool.filter(n=>(byear==='all'||String(n.year)===byear)&&hit([n.title,n.summary,bwhen(n),ename(n),'newsletter'].join(' ')));
+ if(!pool.length){ $('bfeat').innerHTML=`<div class="soon"><b>${esc(EDN[bed])}</b><h3>First issue coming soon</h3><p>Check back soon for our first edition.</p></div>`; $('bgrid').innerHTML=''; $('bcount').textContent=''; return; }
+ const f=shown[0], rest=shown.slice(1);
+ $('bfeat').innerHTML=f?`<article class="feat"><a class="cv" href="#blog/${esc(f.slug)}" aria-label="Read ${esc(f.title)}"><span class="ccard" role="img" aria-label="${esc(bwhen(f))}" style="--len:${MONTHS[f.month-1].length}">${f.edition==='africa'?'<span class="ced">Africa</span>':''}<span class="cm">${esc(MONTHS[f.month-1])}</span><span class="cy">${esc(String(f.year))}</span></span></a><div class="tx"><span class="tag">Latest issue</span><span class="when">${esc(ename(f))} · ${esc(bwhen(f))}</span><h2>${esc(f.title)}</h2><p>${esc(f.summary)}</p>${nlActs(f)}</div></article>`:(briefs.length?'<p class="bempty">No newsletters match your search.</p>':'');
+ $('bgrid').innerHTML=rest.map(n=>`<article class="nl"><a class="cv" href="#blog/${esc(n.slug)}" aria-label="Read ${esc(n.title)}"><span class="ccard" role="img" aria-label="${esc(bwhen(n))}">${n.edition==='africa'?'<span class="ced">Africa</span>':''}<span class="cm">${esc(MONTHS[n.month-1])}</span><span class="cy">${esc(String(n.year))}</span></span></a><div class="bd"><span class="when">${esc(ename(n))} · ${esc(bwhen(n))}</span><h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p>${nlActs(n)}</div></article>`).join('');
+ $('bcount').textContent=shown.length+(shown.length===1?' issue':' issues')+(bed==='all'?'':' of '+EDN[bed])+(byear==='all'?'':' in '+byear)+(bq?' matching “'+$('bq').value.trim()+'”':'');
+ 
+}
+function renderYears(){
+ const ys=[...new Set(briefs.map(n=>String(n.year)))].sort((a,b)=>b-a);
+ $('years').innerHTML=['all',...ys].map(y=>`<button type="button" data-y="${y}" class="${y===byear?'on':''}" aria-pressed="${y===byear}">${y==='all'?'All':y}</button>`).join('');
+}
+$('eds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;bed=b.dataset.e;[...$('eds').children].forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});renderBriefs();});
+$('years').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;byear=b.dataset.y;renderYears();renderBriefs();});
+$('bq').addEventListener('input',()=>{bq=$('bq').value.trim().toLowerCase();renderBriefs();});
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;[...$('filters').children].forEach(x=>x.classList.toggle('on',x===b));showSections();if(filter!=='Newsletter')list();});
+function showSections(){ $('allposts').style.display=filter==='Newsletter'?'none':''; $('brief').style.display=filter==='Article'?'none':''; }
+/* newsletter articles */
+function renderBrief(slug){
+ const n=briefs.find(x=>x.slug===slug);
+ if(!n){$('article').innerHTML='<p>That newsletter could not be found.</p><a class="back" href="#blog/brief">Back to The Moonlight Brief</a>';return;}
+ let html=`<a class="back" href="#blog/brief" style="margin:0 0 24px">← Back to The Moonlight Brief</a><div class="meta">${esc(ename(n))} · ${esc(bwhen(n))}</div><h1>${esc(n.title)}</h1>`;
+ let inList=false;
+ for(const [t,txt,alt] of (n.body||[])){
+  if(t==='li'){ if(!inList){html+='<ul>';inList=true;} html+='<li>'+esc(txt)+'</li>'; continue; }
+  if(inList){html+='</ul>';inList=false;}
+  if(t==='img') html+=`<figure class="afig"><img src="${esc(txt)}" alt="${esc(alt||'')}" loading="lazy"></figure>`;
+  else html+= t==='h'?`<h2>${esc(txt)}</h2>`:`<p>${esc(txt)}</p>`;
+ }
+ if(inList) html+='</ul>';
+ html+='<div class="subend"><p>Enjoyed this issue? Get the next one by email.</p><button type="button" class="btn" data-sub>Subscribe</button></div>';
+ html+='<a class="back" href="#blog/brief">← Back to The Moonlight Brief</a>';
+ $('article').innerHTML=html;
+}
+function pickFilter(f){ filter=f; [...$('filters').children].forEach(x=>x.classList.toggle('on',x.dataset.f===f)); showSections(); if(f!=='Newsletter') list(); }
+fetch('newsletters/newsletters.json').then(r=>r.json()).then(d=>{
+ briefs=(d.newsletters||[]).slice().sort((a,b)=>(b.year-a.year)||(b.month-a.month));
+ renderYears(); renderBriefs(); route();
+}).catch(()=>{ $('bfeat').innerHTML='<p class="bempty">Newsletters could not be loaded.</p>'; });
+fetch('blog/posts.json').then(r=>r.json()).then(d=>{
+ posts=(d.posts||[]).slice().sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+ renderLatest(); list(); route();
+}).catch(()=>{ $('latest').innerHTML=$('allposts').innerHTML='<p class="empty">Posts could not be loaded.</p>'; });
+
+
+/* Icons */
+const IC={clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8c1.5 2 2.5 3 2.5 4.5a2.5 2.5 0 0 1-5 0C9.5 11 10.5 10 12 8z"/>',bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',scan:'<path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4"/><path d="M8 12h8"/>',swap:'<path d="M4 8h13l-3-3M20 16H7l3 3"/>',ride:'<circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l4-7h5l3 7M10 10l-1-3H7"/>',truck:'<path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',building:'<path d="M4 21V5l8-3v19M12 9h8v12M8 8v.01M8 12v.01M8 16v.01M16 13v.01M16 17v.01"/>',hand:'<path d="M3 12l4-4 4 3 3-3 4 4-6 6z"/><path d="M7 8l3-3h4l3 3"/>',factory:'<path d="M3 21V10l6 4V10l6 4V6l6 3v12z"/>',gov:'<path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M2 10l10-6 10 6z"/>'};
+document.querySelectorAll('[data-i]').forEach(e=>{e.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(IC[e.dataset.i]||'')+'</svg>';});
+
+/* Energy Hub tabs */
+const tabs=[...document.querySelectorAll('#hubs [role=tab]')];
+function pick(tb){tabs.forEach(x=>{const on=x===tb;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on;});}
+tabs.forEach((tb,i)=>{tb.addEventListener('click',()=>pick(tb));tb.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];pick(n);n.focus();}});});
+
+/* Swap steps cycle */
+const sts=[...document.querySelectorAll('#steps4 .st')];let si=0;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce) setInterval(()=>{sts.forEach((s,k)=>s.classList.toggle('on',k===si));si=(si+1)%sts.length;},1800); else sts[0].classList.add('on');
+
+/* Network diagram */
+const NODES=[["Riders","Delivery riders, couriers and the public swap a flat battery for a full one in under two minutes and pay for energy, not the battery."],["Fleets","Delivery and courier operators bring concentrated demand and keep their riders earning instead of waiting to charge."],["Host sites","Businesses and landlords host Energy Hubs and earn a share of every swap."],["Franchise partners","Local businesses run Energy Hubs on our hardware, platform and brand, bringing customers, locations and operations."],["Vehicle makers","Electric bike, motorcycle and tricycle makers whose vehicles use our interoperable batteries."],["Battery makers","Approved battery formats join the network after testing, so riders and fleets are not tied to one brand."],["Governments","Cities and public bodies working on safer charging, cleaner air and local jobs."],["Software and data","The rider app, partner back office, fleet API and battery telemetry that run the whole network."]];
+const R=165,cx=300,cy=210;let lk='',nd='';
+NODES.forEach(([n],k)=>{const a=-Math.PI/2+k*2*Math.PI/NODES.length,x=cx+R*Math.cos(a)*1.25,y=cy+R*Math.sin(a)*.95;
+ lk+=`<line class="lk" data-k="${k}" x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`;
+ nd+=`<g class="nd" data-k="${k}" tabindex="0" role="button" aria-label="${esc(n)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="11"/><text x="${x.toFixed(1)}" y="${(y+(y<cy?-20:30)).toFixed(1)}" text-anchor="middle">${esc(n)}</text></g>`;});
+$('links').innerHTML=lk;$('nodes').innerHTML=nd;
+function sel(k){document.querySelectorAll('.nd').forEach(g=>g.classList.toggle('on',+g.dataset.k===k));document.querySelectorAll('.lk').forEach(l=>l.classList.toggle('on',+l.dataset.k===k));$('nettitle').textContent=NODES[k][0];$('nettext').textContent=NODES[k][1];}
+document.querySelectorAll('.nd').forEach(g=>{const k=+g.dataset.k;g.addEventListener('click',()=>sel(k));g.addEventListener('mouseenter',()=>sel(k));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sel(k);}});});
+
+/* Animate charts when they come into view */
+const play=el=>{
+ el.querySelectorAll('.arc').forEach(a=>a.setAttribute('stroke-dasharray',a.dataset.to));
+ el.querySelectorAll('.tbar i').forEach(b=>b.style.width=b.dataset.w);
+ el.querySelectorAll('.growth i').forEach(b=>b.style.height=b.dataset.h);
+ const rl=el.querySelector('#routeline'); if(rl) rl.style.strokeDashoffset='0';
+ el.querySelectorAll('.count').forEach(c=>{const n=+c.dataset.n,s=c.dataset.s||'';if(reduce){c.textContent=n+s;return;}let t0=null;const f=ts=>{t0=t0||ts;const p=Math.min((ts-t0)/1400,1);c.textContent=Math.round(n*p*(2-p))+s;if(p<1)requestAnimationFrame(f);};requestAnimationFrame(f);});
+};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){play(e.target);io.unobserve(e.target);}}),{threshold:.25});
+document.querySelectorAll('.info,.route,.global').forEach(el=>io.observe(el));
+
+/* Routing */
+const views=['home','about','blog','contact'];
+const bar=$('bar');
+function route(){
+ const h=decodeURIComponent(location.hash.slice(1));
+ const [v,slug]=h.split('/');
+ let view=views.includes(v)?v:'home';
+ let target=null;
+ if(!views.includes(v)&&h){ const el=document.getElementById(h); if(el&&el.closest('main[data-view="home"]')) target=el; }
+ document.querySelectorAll('main[data-view]').forEach(m=>m.classList.toggle('show',m.dataset.view===view));
+ document.querySelectorAll('nav [data-link]').forEach(a=>a.classList.toggle('on',a.dataset.link===view));
+ let toBrief=false; if(view==='blog'&&slug==='brief'){ $('bloglist').hidden=false; $('bloghead').hidden=false; $('blogpost').hidden=true; pickFilter('Newsletter'); toBrief=true; } else if(view==='blog'&&slug&&(slug.startsWith('brief-')||slug.startsWith('africa-'))){ $('bloglist').hidden=true; $('bloghead').hidden=true; $('blogpost').hidden=false; $('blogpost').style.paddingTop='160px'; if(briefs.length) renderBrief(slug); } else if(view==='blog'){ const post=!!slug; $('bloglist').hidden=post; $('bloghead').hidden=post; $('blogpost').hidden=!post; if(post) $('blogpost').style.paddingTop='160px'; if(post&&posts.length) renderPost(slug); }
+ $('nav').classList.remove('open'); $('menu').setAttribute('aria-expanded','false');
+ if(toBrief) setTimeout(()=>{ const b=$('brief'); window.scrollTo(0,b.getBoundingClientRect().top+window.scrollY-130); },30); else if(target) target.scrollIntoView(); else window.scrollTo(0,0);
+ paint();
+}
+function paint(){ $('hdr').classList.toggle('scrolled',window.scrollY>40); }
+window.addEventListener('hashchange',route);
+window.addEventListener('scroll',paint,{passive:true});
+$('menu').addEventListener('click',()=>{const o=$('nav').classList.toggle('open');$('menu').setAttribute('aria-expanded',o);});
+route();
+const pg=$('progressgrid'); const mq=matchMedia('(max-width:860px)'); const fit=()=>pg.style.gridTemplateColumns=mq.matches?'1fr':'1fr 1fr'; mq.addEventListener('change',fit); fit();
+}
+</script>
+<script>
+(function(){
+  var TO='info@moonlightenergy.co.uk';
+  var f=document.getElementById('enqform'); if(!f) return;
+  var st=document.getElementById('enqstatus'), btn=document.getElementById('enqsend');
+  document.querySelectorAll('[data-enq]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      f.enquiry_type.value=a.getAttribute('data-enq');
+      document.getElementById('enquiry').scrollIntoView({behavior:'smooth',block:'start'});
+      setTimeout(function(){f.name.focus({preventScroll:true});},500);
+    });
+  });
+  function say(t,c){st.textContent=t;st.className='fstatus'+(c?' '+c:'');}
+  var labels={name:'Full name',email:'Email',phone:'Phone',organisation:'Organisation',enquiry_type:'Enquiry type',country:'Country',message:'Message'};
+  f.addEventListener('input',function(e){e.target.classList&&e.target.classList.remove('bad');});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(f._honey.value) return;
+    var bad=null;
+    ['name','email','enquiry_type','message'].forEach(function(k){
+      var el=f[k], v=el.value.trim(), ok=v!=='' && (k!=='email'||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+      el.classList.toggle('bad',!ok); if(!ok&&!bad) bad=el;
+    });
+    if(bad){say('Please fill in the highlighted fields.','err');bad.focus();return;}
+    if(!f.consent.checked){say('Please tick the box so we can reply to you.','err');f.consent.focus();return;}
+    var data={}; Object.keys(labels).forEach(function(k){data[labels[k]]=f[k].value.trim();});
+    var subject='Website enquiry: '+data['Enquiry type']+' from '+data['Full name'];
+    var payload=Object.assign({_subject:subject,_template:'table',_captcha:'false',_replyto:data['Email']},data);
+    btn.disabled=true; say('Sending…');
+    var ctl=('AbortController' in window)?new AbortController():null;
+    var timer=setTimeout(function(){ctl&&ctl.abort();},15000);
+    fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload),signal:ctl?ctl.signal:undefined})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok||String(j.success)!=='true')throw new Error('send');});})
+      .then(function(){clearTimeout(timer);f.reset();say('Thank you. Your message has been sent and we will be in touch soon.','ok');btn.disabled=false;})
+      .catch(function(){
+        clearTimeout(timer);btn.disabled=false;
+        var body=Object.keys(data).map(function(k){return k+': '+data[k];}).join('\n');
+        var href='mailto:'+TO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+        st.className='fstatus err';
+        st.innerHTML='';
+        st.appendChild(document.createTextNode('We could not send your message from this page. '));
+        var a=document.createElement('a'); a.href=href; a.textContent='Send it by email instead'; st.appendChild(a);
+        st.appendChild(document.createTextNode('; your details are already filled in.'));
+      });
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var TO='info@moonlightenergy.co.uk', m=document.getElementById('submod'), f=document.getElementById('subform');
+  if(!m||!f) return;
+  var st=document.getElementById('substatus'), btn=document.getElementById('subsend'), last=null;
+  function open(){ last=document.activeElement; m.hidden=false; document.body.style.overflow='hidden'; st.textContent=''; st.className='fstatus'; f.querySelectorAll('.bad').forEach(function(x){x.classList.remove('bad');}); setTimeout(function(){f.name.focus();},50); }
+  function close(){ if(m.hidden) return; m.hidden=true; document.body.style.overflow=''; if(last) last.focus(); }
+  document.addEventListener('click',function(e){ if(e.target.closest('[data-sub]')){ e.preventDefault(); open(); } });
+  document.getElementById('subx').addEventListener('click',close);
+  m.addEventListener('click',function(e){ if(e.target===m) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+  f.addEventListener('input',function(e){ e.target.classList&&e.target.classList.remove('bad'); });
+  var liuk=document.getElementById('liuk'), liaf=document.getElementById('liaf'); function liShow(){ var v=f.newsletter.value; liuk.hidden=v==='The Moonlight Brief Africa'; liaf.hidden=v==='The Moonlight Brief (UK)'; } f.newsletter.addEventListener('change',liShow); liShow();
+  function say(t,c){ st.textContent=t; st.className='fstatus'+(c?' '+c:''); }
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); if(f._honey.value) return;
+    var bad=null;
+    ['name','email','country'].forEach(function(k){ var el=f[k], v=el.value.trim(), ok=v!==''&&(k!=='email'||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)); el.classList.toggle('bad',!ok); if(!ok&&!bad) bad=el; });
+    if(bad){ say('Please fill in the highlighted fields.','err'); bad.focus(); return; }
+    if(!f.consent.checked){ say('Please tick the box to subscribe.','err'); f.consent.focus(); return; }
+    var data={'Full name':f.name.value.trim(),'Email':f.email.value.trim(),'Country':f.country.value.trim(),'Newsletter':f.newsletter.value};
+    var subject='Newsletter subscription: '+data['Full name']+' ('+data['Country']+')';
+    btn.disabled=true; say('Subscribing…');
+    var ctl=('AbortController' in window)?new AbortController():null, timer=setTimeout(function(){ctl&&ctl.abort();},15000);
+    fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.assign({_subject:subject,_template:'table',_captcha:'false',_replyto:data['Email']},data)),signal:ctl?ctl.signal:undefined})
+      .then(function(r){ return r.json().catch(function(){return {};}).then(function(j){ if(!r.ok||String(j.success)!=='true') throw new Error('send'); }); })
+      .then(function(){ clearTimeout(timer); var ch=f.newsletter.value; f.reset(); f.newsletter.value=ch; liShow(); btn.disabled=false; say('Thank you for subscribing. You will hear from us when the next issue is out. Follow us on LinkedIn too, using the button below.','ok'); })
+      .catch(function(){
+        clearTimeout(timer); btn.disabled=false;
+        var body=Object.keys(data).map(function(k){return k+': '+data[k];}).join('\n');
+        st.className='fstatus err'; st.textContent='We could not subscribe you from this page. ';
+        var a=document.createElement('a'); a.href='mailto:'+TO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body); a.textContent='Subscribe by email instead';
+        st.appendChild(a); st.appendChild(document.createTextNode('; your details are already filled in.'));
+      });
+  });
+})();
+</script>
+</body>
+</html>

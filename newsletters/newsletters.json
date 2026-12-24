@@ -1,0 +1,731 @@
+{
+ "newsletters": [
+  {
+   "slug": "brief-2026-10",
+   "year": 2026,
+   "month": 10,
+   "title": "Investor Briefing 2.0",
+   "summary": "A recap of our second Investor Briefing at County Hall, London, with new research on delivery rider battery safety, the growing debate on illegal e-bikes and what makes a good host location.",
+   "body": [
+    [
+     "p",
+     "Bringing investors and industry leaders together to examine the next phase of electric mobility was a defining moment. On the 1st of October, we hosted our second Investor Briefing at Sustainable Ventures Workspace, County Hall, London, bringing together key leaders and experts to discuss our progress, commercial model and the opportunities ahead."
+    ],
+    [
+     "img",
+     "newsletters/img/2026-10-investor-briefing.jpg",
+     "Guests at Investor Briefing 2.0, County Hall, London"
+    ],
+    [
+     "p",
+     "We shared our progress, commercial model behind Swap It and explored opportunities across our UK and African markets. We also examined the partnerships, investment and infrastructure required to support the next phase of our development."
+    ],
+    [
+     "p",
+     "The discussions reinforced the importance of building a commercially viable electric mobility network through collaboration and a clear understanding of market requirements."
+    ],
+    [
+     "p",
+     "We appreciate everyone who attended and contributed their perspectives. If you would like to explore the discussions further, our Investor key takeaway booklet is available upon request, email us at: info@moonlightenergy.co.uk."
+    ],
+    [
+     "h",
+     "Battery safety: A responsibility beyond the battery itself"
+    ],
+    [
+     "p",
+     "Research published by University College London in partnership with Electrical Safety First examined battery fire risks experienced by delivery riders. The findings highlighted several concerns:"
+    ],
+    [
+     "li",
+     "73% of surveyed delivery riders expressed concern about battery fires."
+    ],
+    [
+     "li",
+     "10% reported having personally experienced battery overheating."
+    ],
+    [
+     "li",
+     "39% reported charging their batteries overnight."
+    ],
+    [
+     "li",
+     "Approximately 21% used modified pedal bicycles."
+    ],
+    [
+     "img",
+     "newsletters/img/2026-10-delivery-rider.jpg",
+     "A delivery rider on an electric bike"
+    ],
+    [
+     "p",
+     "The research also drew attention to the influence of financial pressures, housing conditions, limited safety training and inadequate access to appropriate charging facilities. Its recommendations included stronger product regulation, improved rider training and greater access to communal charging hubs and approved battery storage facilities."
+    ],
+    [
+     "p",
+     "These findings reinforce an important point: battery safety must be considered as an infrastructure and operational responsibility, not simply a technical feature."
+    ],
+    [
+     "p",
+     "A battery management system (BMS) plays an important role in monitoring and managing battery operation, but it cannot eliminate every possible failure. Appropriate battery design, testing, charging, storage, handling and emergency procedures remain essential. We recognise the importance of these considerations in developing our battery storage infrastructure, including appropriate fire safety provisions."
+    ],
+    [
+     "h",
+     "Growing concern on e-bikes"
+    ],
+    [
+     "p",
+     "The growing discussion around illegal e-bikes in the UK’s delivery sector is gradually being an issue for riders."
+    ],
+    [
+     "p",
+     "The issue raises important questions about the responsibilities of delivery platforms, vehicle operators, manufacturers and other industry participants. The conversation extends beyond the vehicles themselves, it includes how electric vehicles are purchased, modified, maintained and used, as well as whether riders have access to appropriate safety information and equipment. A sustainable electric mobility sector requires clear standards, responsible operating practices and greater cooperation across the industry."
+    ],
+    [
+     "p",
+     "As adoption increases, safety and compliance must remain central to the development of commercial electric transport."
+    ],
+    [
+     "h",
+     "Opportunities with commercial property owners"
+    ],
+    [
+     "p",
+     "Commercial premises play an important role in supporting electric mobility infrastructure."
+    ],
+    [
+     "p",
+     "For delivery riders, strategically positioned infrastructure can provide a practical stop along existing working routes, helping reduce the time spent waiting for batteries to recharge. For property owners and retailers, hosting a hub creates additional commercial opportunities and brings new activity to suitable premises."
+    ],
+    [
+     "p",
+     "However, we recognise that a successful location requires more than available space. It must be assessed against several practical considerations:"
+    ],
+    [
+     "li",
+     "Proximity to delivery routes and commercial activity."
+    ],
+    [
+     "li",
+     "Accessibility for riders and customers."
+    ],
+    [
+     "li",
+     "Available electricity capacity."
+    ],
+    [
+     "li",
+     "Local demand and operational suitability."
+    ],
+    [
+     "img",
+     "newsletters/img/2026-10-host-site.jpg",
+     "A Swap It Energy Hub outside a commercial property"
+    ],
+    [
+     "p",
+     "Local businesses and property owners have an important role to play in the development of accessible electric mobility infrastructure. Our focus is on identifying locations where the infrastructure can serve a genuine operational need while creating value for the host business."
+    ],
+    [
+     "h",
+     "Swap It: Keeping commercial electric vehicles moving"
+    ],
+    [
+     "p",
+     "Throughout October, we continued to communicate the purpose behind Swap It and the role it can play in supporting commercial electric mobility."
+    ],
+    [
+     "p",
+     "Delivery riders and commercial fleets have different energy requirements from private vehicle owners, their vehicles are often used intensively, and time spent waiting for a battery to recharge can interrupt daily operations. Swap It enables compatible L-category electric vehicles exchange depleted batteries for charged ones, with the process designed to take approximately two minutes."
+    ],
+    [
+     "p",
+     "However, we see the opportunity as extending beyond individual battery exchanges."
+    ],
+    [
+     "p",
+     "Building a functioning network requires coordination between vehicles, batteries, fleet operators, host locations, energy infrastructure and technology providers. It also requires an operating model capable of supporting reliable services and sustainable network development."
+    ],
+    [
+     "h",
+     "Looking ahead"
+    ],
+    [
+     "p",
+     "The transition to commercial electric mobility requires more than vehicle adoption. It requires partnerships, appropriate infrastructure, responsible safety practices and commercially viable deployment models."
+    ],
+    [
+     "p",
+     "As we look ahead, our focus remains on engaging with fleet operators and suitable host locations, progressing with the partnerships needed to support electric commercial transport."
+    ],
+    [
+     "p",
+     "What needs to change to make electric bikes a safer, more reliable and practical option for delivery riders across the UK? Join the conversation."
+    ]
+   ],
+   "edition": "uk"
+  },
+  {
+   "slug": "brief-2026-09",
+   "year": 2026,
+   "month": 9,
+   "title": "The PowerShelter partnership and Investor Briefing 2.0",
+   "summary": "With every successful innovation, partners matter. Progress is never built alone, it is built with people who believe, support, and grow together. Our partnership with PowerShelter shows this, and so does our place on the EVIEs 2026 shortlist.",
+   "body": [
+    [
+     "p",
+     "As we look back on September, we see a month shaped by partnership, product development and an important conversation about what it takes to keep electric mobility moving. Our work continued across the UK and Africa, and we closed the month by welcoming investors and industry voices to our Investor Briefing 2.0 in London."
+    ],
+    [
+     "h",
+     "Our partnership with PowerShelter"
+    ],
+    [
+     "p",
+     "This September we announced our partnership with PowerShelter. We plan to combine our Swap It battery swapping technology, batteries and software with PowerShelter’s charging and swapping infrastructure and deployment capability, with the aim of accelerating UK infrastructure for commercial electric vehicles."
+    ],
+    [
+     "img",
+     "newsletters/img/2026-09-powershelter-signing.jpg",
+     "Signing the partnership between Moonlight Energy and PowerShelter"
+    ],
+    [
+     "p",
+     "In describing the scale of the opportunity, we set out an ambition of up to £10 million in infrastructure, support for 10,000 commercial electric vehicles and the potential to avoid around 25,000 tonnes of tailpipe CO₂ emissions each year at scale. The work ahead is to turn the partnership into practical plans with fleets and host locations."
+    ],
+    [
+     "h",
+     "The Swap It Energy Hub"
+    ],
+    [
+     "p",
+     "We were pleased to introduce the newly developed Swap It Energy Hub for the UK: a compact, scalable battery swapping solution for electric two wheelers. Well sited hubs can help bring energy access closer to the places where riders work and businesses operate."
+    ],
+    [
+     "img",
+     "newsletters/img/2026-09-energy-hub.jpg",
+     "A rider using the Swap It Energy Hub"
+    ],
+    [
+     "p",
+     "Across our UK work, we are continuing conversations about sites, fleet needs and the partners required to make a network useful. This September communications invited landlords, property owners, delivery platforms, vehicle manufacturers and infrastructure partners to take part in that discussion. We see these relationships as an important part of making the network work in practice."
+    ],
+    [
+     "p",
+     "Clean energy has a wider role in supporting local businesses, skilled work and entrepreneurship. For us, the electric mobility transition is not only about the vehicles on the road; it is also about the people who maintain them, operate the energy systems and build businesses around them. These are perspectives that inform our approach as we build relationships across the mobility and energy sectors."
+    ],
+    [
+     "h",
+     "Meet Ruslan Kinebas"
+    ],
+    [
+     "img",
+     "newsletters/img/2026-09-ruslan-kinebas.jpg",
+     "Ruslan Kinebas, Non-Executive Director of Moonlight Energy"
+    ],
+    [
+     "p",
+     "We were delighted to announce Ruslan Kinebas as a Non-Executive Director of Moonlight Energy. Ruslan brings extensive international experience across automotive distribution and mobility. Before joining us, he led Inchcape’s APAC business as CEO and held senior roles including CEO Emerging Markets and CEO Americas & Africa. His background includes international market development and strategic partnerships."
+    ],
+    [
+     "p",
+     "We are pleased to welcome his perspective as we develop Swap It Energy Hubs across the UK and Africa."
+    ],
+    [
+     "h",
+     "EVIEs 2026 shortlist"
+    ],
+    [
+     "img",
+     "newsletters/img/2026-09-evies-shortlist.jpg",
+     "Swap It on the EVIEs 2026 shortlist"
+    ],
+    [
+     "p",
+     "September also brought recognition for the work behind Swap It EV, it was named on the EVIEs 2026 shortlist for Start-up of the year, scheduled for 18 November 2026 at Hilton London Metropole. We are pleased to be included and look forward to the awards and the connections to be made."
+    ],
+    [
+     "h",
+     "Investor Briefing 2.0: Powering the Next Phase of Electric Mobility"
+    ],
+    [
+     "p",
+     "On Thursday 1 October, we welcomed investors and industry voices to Investor Briefing 2.0 at Sustainable Ventures Workspace, County Hall, London where we shared our progress and commercial model, explored the UK and African opportunities, and hear perspectives on the infrastructure and partnerships needed for electric mobility."
+    ],
+    [
+     "img",
+     "newsletters/img/2026-09-investor-briefing-panel.jpg",
+     "The panel at Investor Briefing 2.0"
+    ],
+    [
+     "p",
+     "The event was hosted by Sara Sloman. With speakers including Moonlight Energy’s CEO Emmanuel Igbinovia and the team Rosie Bailey, Clive Southwell and Ian Hobday. Industry speakers included Jake De Wulf, Co-Founder and CCO of PowerShelter, and Glen Tonkyn, CEO of Galaxon and Co-Founder of EV Infinity. The panel was announced with Valeria Pensabene as lead panelist, alongside James Coombs O’Brien, Paul Jewell, CEO of Eskuta, and Dr Eni Oko, Senior Lecturer in Chemical Engineering at Newcastle University."
+    ],
+    [
+     "p",
+     "We invited investors and prospective funders, property owners and landlords, fleet and delivery operators, vehicle and infrastructure partners, and professionals working across clean mobility and energy."
+    ],
+    [
+     "p",
+     "The discussion was framed around our progress, the Swap It commercial model, infrastructure, partnerships, deployment realities and our next phase of growth. Send us an email and we will send our Investor Key booklet entailing all the necessary information."
+    ],
+    [
+     "p",
+     "The briefing reinforced the importance of turning a network opportunity into practical delivery. Site access, fleet demand, safe battery management, operating economics and strong local partnerships will all shape whether infrastructure can scale."
+    ],
+    [
+     "p",
+     "You can watch the live event on LinkedIn."
+    ],
+    [
+     "h",
+     "The wider UK picture"
+    ],
+    [
+     "p",
+     "The Guardian on 12 September reported that London authorities had seized 3,393 dockless e-bikes in 2026 to date, 23% more than during all of 2025. The story highlights the need to consider accessibility and public-space management alongside the growth of shared e-bike use."
+    ],
+    [
+     "p",
+     "Battery safety also received renewed attention. Following a fatal house fire in Bootle, Merseyside Fire and Rescue Service said an electrical event caused a lithium-ion battery to enter thermal runaway. Separately, BBC Verify figures reported more than 2,000 fires involving e-bikes, e-scooters or their batteries between 2019 and 2025, alongside 18 deaths and nearly 700 injuries. We recognise the seriousness of these incidents. Safe battery design, testing, storage, charging and public education are essential across the sector."
+    ],
+    [
+     "h",
+     "Looking ahead"
+    ],
+    [
+     "p",
+     "Our next phase is focused on developing the network through partnerships with host businesses, mobility operators and fleets, while continuing our work on energy management."
+    ],
+    [
+     "p",
+     "September reminded us that electric mobility depends on more than vehicles alone. It needs energy access suited to different journeys and working patterns, practical sites, safe battery management and partnerships that can make deployment work."
+    ],
+    [
+     "p",
+     "Thank you to everyone who joined our conversations, shared perspectives and supported our work during the month. We look forward to continuing to build the relationships and infrastructure needed to keep commercial electric mobility moving."
+    ]
+   ],
+   "edition": "uk"
+  },
+  {
+   "slug": "brief-2026-08",
+   "year": 2026,
+   "month": 8,
+   "title": "Two markets, one strategy, one very large problem to solve",
+   "summary": "Why delivery riders need energy infrastructure built around the way they work, and why battery swapping works alongside charging rather than against it.",
+   "body": [
+    [
+     "p",
+     "The infrastructure supporting electric mobility is not evolving at the same pace for every type of user. The UK is adding charging infrastructure but infrastructure expansion does not automatically mean infrastructure is being designed for every user."
+    ],
+    [
+     "p",
+     "This is particularly relevant for electric two wheelers. A delivery rider does not use an EV in the same way that a private car owner uses an EV. Their vehicle is an income generating asset, their working day is measured in journeys, deliveries and uptime."
+    ],
+    [
+     "p",
+     "That changes the economics of energy and it is why we believe the next stage of the transition will require a more nuanced approach to EV infrastructure. More chargers alone will not solve every mobility problem."
+    ],
+    [
+     "p",
+     "That distinction has shaped much of our thinking this month and it has brought us back to a bigger question:"
+    ],
+    [
+     "p",
+     "How do we build energy infrastructure around the way people actually use electric vehicles? Find out at our Investor Briefing in London."
+    ],
+    [
+     "img",
+     "newsletters/img/2026-08-investor-briefing-date.jpg",
+     "Investor Briefing, Thursday 1st October 2026, County Hall, London"
+    ],
+    [
+     "h",
+     "Battery swapping is not a fight against charging."
+    ],
+    [
+     "p",
+     "Charging remains essential but not every vehicle, rider or business can afford the same amount of downtime."
+    ],
+    [
+     "p",
+     "For a delivery rider, it can mean fewer deliveries, less vehicle utilisation and lost working time. Battery swapping offers another way to manage that challenge: exchange a depleted battery for a charged one and get back on the road."
+    ],
+    [
+     "img",
+     "newsletters/img/2026-08-energy-hub.jpg",
+     "A rider swapping a battery at a Swap It Energy Hub"
+    ],
+    [
+     "p",
+     "The opportunity is therefore not to replace charging, it is to build an energy system where charging and swapping serve different moments and different users."
+    ],
+    [
+     "h",
+     "What comes next?"
+    ],
+    [
+     "p",
+     "Our next phase is about moving from infrastructure development to network development. Expanding conversations with businesses that could host battery swapping infrastructure, working with mobility operators and fleets, and continuing to build the partnerships required to make swapping commercially viable at scale. We are also looking ahead to the role that energy management can play in the network."
+    ]
+   ],
+   "edition": "uk"
+  },
+  {
+   "slug": "brief-2026-07",
+   "year": 2026,
+   "month": 7,
+   "title": "Delivery rider safety and purpose-built energy",
+   "summary": "The fire risks linked to charging at home, and how battery swapping becomes an energy platform for commercial mobility.",
+   "body": [
+    [
+     "h",
+     "Here’s what has happened in the last month."
+    ],
+    [
+     "p",
+     "We focused on one of the most important conversations in electric mobility today, “delivery riders safety”. We examined the increasing fire risks linked to home charging and reinforced the need for purpose built energy infrastructure. By focusing on solutions on battery swapping, practical and reliable energy access can improve safety, reduce downtime, and keep riders moving with confidence."
+    ],
+    [
+     "h",
+     "Two Markets one strategy, one very large problem to solve."
+    ],
+    [
+     "p",
+     "EV transition requires more than electric vehicles, it needs reliable energy infrastructure. Battery swapping is often seen as a network of cabinets and batteries, but the real advantage lies in what riders don’t see. Every battery swap generates insights that help optimise availability, reduce downtime, and improve the reliability of the entire system. As the network grows, it doesn’t just expand, it becomes smarter. This is the difference between building charging infrastructure and building an energy platform designed for commercial mobility."
+    ],
+    [
+     "img",
+     "newsletters/img/2026-07-everyday-difference.jpg",
+     "The Energy Hub and the everyday difference: less waiting, cleaner streets, clean power ready"
+    ],
+    [
+     "h",
+     "What we have built, what we have proven. What comes next."
+    ],
+    [
+     "p",
+     "Progress has been made in building our practical battery swapping ecosystem “Swap It” while looking ahead to our next milestone."
+    ],
+    [
+     "p",
+     "We invite you to our second Investor Briefing this October, where we will outline key milestone, industry insights, market trends, and what's next as we continue expanding our infrastructure and partnerships across the UK."
+    ],
+    [
+     "img",
+     "newsletters/img/2026-07-investor-briefing.jpg",
+     "Invitation to Investor Briefing 2.0: The Future of Clean Energy"
+    ]
+   ],
+   "edition": "uk"
+  },
+  {
+   "slug": "africa-2026-10",
+   "edition": "africa",
+   "year": 2026,
+   "month": 10,
+   "title": "Infrastructure, Nigeria and interoperability",
+   "summary": "A look back at Investor Briefing 2.0, the realities of commercial transport in Nigeria, our work in Kano and why interoperability matters for a more connected market.",
+   "body": [
+    [
+     "p",
+     "The transition to electric mobility requires more than the adoption of electric vehicles. It depends on the development of reliable infrastructure, viable commercial models and partnerships that reflect the realities of local markets."
+    ],
+    [
+     "p",
+     "Throughout October, our focus remained on these essential considerations as we continued to explore opportunities for commercial electric mobility across Africa. From industry engagement and our work in Nigeria to the wider conversation around interoperability."
+    ],
+    [
+     "h",
+     "Looking back"
+    ],
+    [
+     "p",
+     "On 1 October, we held our second Investor Briefing at London. The event brought together investors, industry professionals and partners to discussing our progress, the commercial model behind Swap It and the opportunities emerging across our UK and African markets. The discussions examined the investment, partnerships and infrastructure required to support the next phase of our development. They also reinforced the importance of collaboration across the electric mobility value chain, including investors, technology providers, fleet operators, property owners and local businesses."
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-10-investor-briefing-team.jpg",
+     "The Moonlight Energy team at Investor Briefing 2.0"
+    ],
+    [
+     "p",
+     "We appreciate everyone who attended and contributed to the discussions. Our Investor Key Takeaway booklet is available upon request: info@moonlightenergy.co.uk"
+    ],
+    [
+     "h",
+     "Addressing the Operational Realities of Commercial Transport"
+    ],
+    [
+     "p",
+     "Nigeria remain an important market in our African strategy. Commercial motorcycles and tricycles play a significant role in everyday transport and provide livelihoods for many operators. The transition to electric mobility presents an opportunity, but it must be supported by infrastructure that reflects the conditions in which these vehicles operate."
+    ],
+    [
+     "p",
+     "Electricity reliability, access to charging, vehicle compatibility and operating costs are among the factors that influence adoption. These considerations are particularly important for commercial riders, whose vehicles are essential to their daily income."
+    ],
+    [
+     "p",
+     "Our pilot with Tuwa Motors in the Tudun Wada community of Kano has provided an opportunity to examine how this model can work within an established commercial transport environment. It has also helped inform our understanding of local rider needs, energy requirements and the practical considerations involved in developing supporting infrastructure."
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-10-kano-tricycle.jpg",
+     "An electric tricycle in Kano, Nigeria"
+    ],
+    [
+     "p",
+     "Our interest in Nigeria extends beyond a single location. However, successful expansion depends on more than identifying prospective locations, it requires an assessment of commercial transport activity, rider demand, site suitability, electricity capacity and the availability of local operating partners. Collaboration with local operators and suitable commercial property owners will therefore remain important as we assess opportunities for future network development."
+    ],
+    [
+     "h",
+     "Interoperability and the Development of a More Connected Market"
+    ],
+    [
+     "p",
+     "As electric mobility expands, interoperability will become increasingly important. Where vehicles, batteries and swapping infrastructure operate on incompatible systems, riders and fleet operators may face limitations in accessing energy services."
+    ],
+    [
+     "p",
+     "Common technical requirements and coordinated infrastructure can help address these barriers. This involves consideration of battery specifications, connectors, safety standards, battery management systems, technology integration and commercial arrangements."
+    ],
+    [
+     "p",
+     "For riders, greater compatibility could widen access to energy infrastructure. For manufacturers, fleet operators and infrastructure providers, it could support more efficient deployment and broader market participation. Clear standards and practical implementation will be essential to building networks that can scale while maintaining safety and reliability."
+    ],
+    [
+     "h",
+     "Looking Ahead"
+    ],
+    [
+     "p",
+     "African markets have distinct transport patterns, energy conditions and commercial requirements. A successful approach to electric mobility must recognise these differences rather than assume that a single model will work everywhere."
+    ],
+    [
+     "p",
+     "Through Swap It, we developed an open and interoperable network that can serve compatible vehicles, riders and fleet operators."
+    ],
+    [
+     "p",
+     "As we move into November, we will continue to assess market opportunities, strengthen industry relationships and develop practical foundations for the next phase of growth."
+    ],
+    [
+     "p",
+     "What do you suggest is most important for accelerating the adoption of electric mobility across Africa: reliable infrastructure, investment or stronger industry partnerships? We welcome your thoughts and perspectives."
+    ]
+   ]
+  },
+  {
+   "slug": "africa-2026-09",
+   "edition": "africa",
+   "year": 2026,
+   "month": 9,
+   "title": "Clean energy, new partners and new markets in Nigeria",
+   "summary": "How battery swapping keeps commercial riders earning, Ruslan Kinebas joining our board, our partnership with PowerShelter and our next markets in Ibadan, Asaba and Awka.",
+   "body": [
+    [
+     "p",
+     "For commercial riders, access to energy and the ability to earn are closely connected. When a motorcycle or tricycle is parked for hours waiting to charge, it cannot carry passengers, make deliveries or generate income. We often see this on a daily basis with delivery riders and high utilised vehicles, for many electric vehicle riders, a vehicle is more than transport; it is a tool for meeting daily expenses and supporting a family. By reducing time spent waiting for a charge, battery swapping can help riders spend more of their working day on the road."
+    ],
+    [
+     "h",
+     "Clean energy and local opportunity"
+    ],
+    [
+     "p",
+     "Recently clean energy has been that reliable energy infrastructure that can create roles for technicians and local operators, while opening opportunities for entrepreneurs and businesses to participate in the energy economy. We believe clean energy infrastructure should help communities capture value from the transition, alongside reducing emissions."
+    ],
+    [
+     "h",
+     "Welcoming Ruslan Kinebas"
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-09-ruslan-kinebas.jpg",
+     "Ruslan Kinebas, Non-Executive Director of Moonlight Energy"
+    ],
+    [
+     "p",
+     "We were pleased to announce Ruslan Kinebas as a Non-Executive Director of Moonlight Energy. Ruslan brings international leadership experience across the automotive and mobility sectors, including market development, business growth and strategic partnerships. His perspective will support our work as we develop Swap It across the UK and Africa."
+    ],
+    [
+     "h",
+     "Swap It for different markets"
+    ],
+    [
+     "p",
+     "This September we introduced the newly developed Swap It Energy Hub, a compact, scalable battery swapping solution for electric two wheelers in the UK. Developing infrastructure that can respond to the needs of different markets is an important part of building a network that is practical, reliable and ready to grow."
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-09-energy-hub.jpg",
+     "The Swap It Energy Hub"
+    ],
+    [
+     "h",
+     "Partnership"
+    ],
+    [
+     "p",
+     "We are delighted to announce our partnership with PowerShelter. We plan to combine our Swap It battery swapping technology, batteries and software with PowerShelter’s charging and swapping infrastructure and deployment capability, with the aim of accelerating UK infrastructure for commercial electric vehicles."
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-09-powershelter-signing.jpg",
+     "Signing the partnership between Moonlight Energy and PowerShelter"
+    ],
+    [
+     "p",
+     "Market developments continued to show why the wider ecosystem matters. Government initiatives and policy interventions are helping create momentum for clean mobility across Africa. Measures supporting electric mobility, clearer regulations and investment in stronger electricity networks are making it easier to develop the infrastructure needed for the transition."
+    ],
+    [
+     "p",
+     "Imports of China's electric motorcycles and three-wheelers to Africa rose by 60% in the first half of 2026, reaching $114.6 million. Morocco recorded 80,188 imports, worth $21.7 million. Import figures show increasing availability, but they do not tell us how many vehicles are registered or in regular use. The next challenge is to ensure that vehicles are supported by suitable energy infrastructure, maintenance, financing and battery services."
+    ],
+    [
+     "p",
+     "The United Nations launched the Global Grids Accelerator to help turn government electricity-grid priorities across Africa and South-East Asia into prepared, financeable projects. Reliable electricity networks will be essential to expanding clean energy and supporting the growth of electric mobility."
+    ],
+    [
+     "h",
+     "Investor Briefing 2.0"
+    ],
+    [
+     "p",
+     "We welcomed investors and industry stakeholders to Investor Briefing 2.0, at Sustainable Workspaces, County Hall, London. The event brought together perspectives on commercial mobility, energy infrastructure, partnerships and the development of Swap It. The briefing gave us an opportunity to share our progress, commercial model and plans for growth, while hearing from people working across energy, mobility and infrastructure. It also gave us valuable perspectives to take forward as we develop the next phase of the business. Watch the full live video on LinkedIn."
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-09-investor-briefing-panel.jpg",
+     "The panel at Investor Briefing 2.0"
+    ],
+    [
+     "h",
+     "New Market Expansion"
+    ],
+    [
+     "p",
+     "Our next set of goal is deploying “Swap It hubs” across three key markets in Ibadan, Asaba, and Awka in Nigeria. This is designed to enhance operational efficiency for riders, ensure uninterrupted power supply, and accelerate the adoption of sustainable transportation across Nigeria."
+    ],
+    [
+     "p",
+     "Thank you to everyone who followed our updates, joined the conversation and shared their perspectives during September and at Investor Briefing 2.0."
+    ]
+   ]
+  },
+  {
+   "slug": "africa-2026-08",
+   "edition": "africa",
+   "year": 2026,
+   "month": 8,
+   "title": "One strategy, a bigger network",
+   "summary": "Electric mobility in Africa is moving beyond isolated demonstrations, and the infrastructure behind it needs to be built for scale and interoperability.",
+   "body": [
+    [
+     "p",
+     "The electric mobility conversation in Africa is becoming increasingly difficult to ignore. From electric motorcycles to three wheelers and last mile delivery, electrification is beginning to move beyond isolated demonstrations."
+    ],
+    [
+     "p",
+     "Policies and market signals that could accelerate the transition are also being adopted by the government."
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-08-electric-two-and-three-wheelers.jpg",
+     "An electric motorcycle and an electric tricycle"
+    ],
+    [
+     "p",
+     "Infrastructure needs to be designed with scale in mind. Recent developments in Rwanda, where new rules are pushing interoperability between electric motorcycles and battery swapping stations, demonstrate why this issue matters for the future of African electric mobility. A fragmented network will limit adoption, and an interoperable one can help unlock it."
+    ],
+    [
+     "h",
+     "Infrastructure Creates Opportunity"
+    ],
+    [
+     "p",
+     "Kano, Nigeria pilot is an important step in understanding how battery swapping can work within real African operating environments and how partnerships can help accelerate adoption."
+    ],
+    [
+     "p",
+     "From conversations around commercial opportunities to the growing policy momentum around electric mobility, the direction is becoming clearer, there is still a long way to go but the foundation is being built."
+    ],
+    [
+     "p",
+     "For investors and businesses, the opportunity is therefore not simply to participate in the growth of EV adoption. It is to help build the infrastructure that makes that growth possible."
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-08-investor-briefing.jpg",
+     "Investor Briefing 2.0, 1st October 2026, London"
+    ],
+    [
+     "h",
+     "What comes next?"
+    ],
+    [
+     "p",
+     "We are moving from demonstrating the value of battery swapping to expanding the ecosystem around it. Bringing Swap It Energy Hubs to locations where electric two and three wheelers are being used commercially, partnering with businesses and property owners that can provide strategic located spaces for energy hubs. needed to make battery swapping more accessible, reliable and scalable across African markets."
+    ]
+   ]
+  },
+  {
+   "slug": "africa-2026-07",
+   "edition": "africa",
+   "year": 2026,
+   "month": 7,
+   "title": "Proving battery swapping in Kano",
+   "summary": "How our work in Kano shows battery swapping helping riders save time and money, the growth of electric two wheelers across Africa, and the training behind our franchise network.",
+   "body": [
+    [
+     "h",
+     "Here’s what has happened in the last month"
+    ],
+    [
+     "p",
+     "Our previously launched pilot proved that battery swapping is more than an idea, it's a practical solution that is already helping riders in Kano Nigeria save time, reduce costs, and embrace cleaner transport across Africa. With growing interest from riders and partners, we are focused on expanding Swap It energy hubs and accelerating clean mobility across more African cities."
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-07-kano-tricycles.jpg",
+     "Tricycle riders in Kano, Nigeria"
+    ],
+    [
+     "h",
+     "Key insight on EV acceleration in African countries."
+    ],
+    [
+     "p",
+     "East Africa remains Africa's fastest growing electric two wheeler market, driven by rising fuel costs, investment in battery swapping infrastructure, and supportive government policies. Electric motorcycles are increasingly being adopted for commercial transport because they offer lower operating costs than petrol. Alternatives in other parts of Africa like Nigeria where the Nigeria's Federal Government has announced plans to deploy 10,000 electric tricycles to strengthen public transportation and reduce reliance on petrol powered vehicles."
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-07-meeting.jpg",
+     "A stakeholder meeting"
+    ],
+    [
+     "h",
+     "Building the People Behind the Network"
+    ],
+    [
+     "p",
+     "As we continue to grow, we are investing in the people who will power our network. One of our key priorities is training operatives across our franchise network, equipping them with the technical skills, safety knowledge, and operational expertise needed to deliver a consistent battery swapping experience. With our franchise training programme underway, we are preparing for the next phase of expansion, bringing Swap It energy hubs to more communities through skilled local teams."
+    ],
+    [
+     "h",
+     "What comes next"
+    ],
+    [
+     "p",
+     "As we look ahead, our focus is on the next phase by expanding partnerships, you are invited to join us this October on our second Investor Briefing in London, where we will share our progress and vision for scaling cleaner, smarter mobility."
+    ],
+    [
+     "img",
+     "newsletters/img/af-2026-07-conversation.jpg",
+     "Moonlight Energy in conversation with partners"
+    ]
+   ]
+  }
+ ]
+}
